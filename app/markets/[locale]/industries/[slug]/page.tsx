@@ -6,13 +6,15 @@ import { markets, siteUrl, type MarketCode } from "@/lib/jobready-data"
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return Object.keys(markets).flatMap((locale) => industries.map((industry) => ({ locale, slug: industry.slug })))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params
-  if (!(locale in markets)) return {}
+  if (!Object.hasOwn(markets, locale)) return {}
   const industry = getIndustry(slug)
   if (!industry) return {}
   const market = markets[locale as MarketCode]
@@ -21,13 +23,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${industry.name} Operations | ${market.name}`,
     description: `${industry.description} Explore an engagement shaped for ${market.name} teams.`,
     keywords: [...industry.keywords.slice(0, 5), industry.name, market.name],
+    robots: { index: false, follow: true },
     alternates: {
       canonical,
-      languages: {
-        "x-default": `${siteUrl}/industries/${industry.slug}`,
-        "en-IN": `${siteUrl}/markets/en-in/industries/${industry.slug}`,
-        "en-GB": `${siteUrl}/markets/en-gb/industries/${industry.slug}`,
-      },
     },
     openGraph: { type: "website", title: `${industry.name} | ${market.name} | JobReady`, description: industry.description, url: canonical },
   }
@@ -35,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function LocalizedIndustryPage({ params }: Props) {
   const { locale, slug } = await params
-  if (!(locale in markets)) notFound()
+  if (!Object.hasOwn(markets, locale)) notFound()
   const industry = getIndustry(slug)
   if (!industry) notFound()
   return <IndustryLanding industry={industry} marketCode={locale as MarketCode} />

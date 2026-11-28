@@ -43,7 +43,7 @@ export default function HomePage() {
           <div className="wrap global-hero-grid">
             <div className="global-hero-copy">
               <span className="eyebrow">PEOPLE OPERATIONS WITHOUT BORDERS</span>
-              <h1>Build Your back-office team Borderless -<br /><span>save 40% on CapEx &amp; OpEx.</span></h1>
+              <h1>Build your back-office team<br /><span>without borders.</span></h1>
               <p className="hero-copy">Scale global operations with dedicated, compliance-ready teams across travel, payroll, and enterprise BPO - eliminating office setup costs, fixed overhead, and multi-country hiring friction.</p>
               <div className="hero-actions">
                 <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Book%20a%20JobReady%20demo">Get a demo <ArrowRight size={16} aria-hidden="true" /></a>
@@ -51,7 +51,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="global-hero-visual">
-              <img src="/images/global-team-hero.png" alt="A diverse global team working together with workforce and payroll dashboards" />
+              <img src="/images/global-team-hero.webp" width={1264} height={848} fetchPriority="high" alt="A diverse global team working together with workforce and payroll dashboards" />
               <div className="visual-badge"><span className="badge-dot" /> People, process, progress</div>
             </div>
           </div>

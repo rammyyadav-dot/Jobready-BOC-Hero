@@ -5,13 +5,15 @@ import { getPage, getPillar, markets, pages, siteUrl, type MarketCode } from "@/
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return Object.keys(markets).flatMap((locale) => pages.map((page) => ({ locale, slug: page.slug })))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params
-  if (!(locale in markets)) return {}
+  if (!Object.hasOwn(markets, locale)) return {}
   const page = getPage(slug)
   if (!page) return {}
   const market = markets[locale as MarketCode]
@@ -20,13 +22,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${page.h1} | ${market.name}`,
     description: `${page.tagline} Explore ${getPillar(page.number)} for ${market.name} teams with JobReady Business Outsourcing.`,
     keywords: [page.h1, getPillar(page.number), market.name, "JobReady Business Outsourcing"],
+    robots: { index: false, follow: true },
     alternates: {
       canonical,
-      languages: {
-        "x-default": `${siteUrl}/${slug}`,
-        "en-IN": `${siteUrl}/markets/en-in/${slug}`,
-        "en-GB": `${siteUrl}/markets/en-gb/${slug}`,
-      },
     },
     openGraph: { type: "website", title: `${page.h1} | ${market.name}`, description: page.tagline, url: canonical },
   }
@@ -34,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function LocalizedServicePage({ params }: Props) {
   const { locale, slug } = await params
-  if (!(locale in markets)) notFound()
+  if (!Object.hasOwn(markets, locale)) notFound()
   const page = getPage(slug)
   if (!page) notFound()
   return <ServiceLanding page={page} marketCode={locale as MarketCode} />
