@@ -1,0 +1,1506 @@
+{
+  "pages": [
+    {
+      "number": 1,
+      "slug": "global-payroll-services",
+      "title": "Global Payroll Services | Workforce Operations – JobReady",
+      "h1": "Coordinate Workforce Operations Across Markets",
+      "tagline": "Explore payroll workflows, approvals and reporting for distributed teams."
+    },
+    {
+      "number": 2,
+      "slug": "employer-of-record-india",
+      "title": "Employer of Record (EOR) Services in India | JobReady",
+      "h1": "Plan Your India Hiring Model with Local Operations Support",
+      "tagline": "Explore hiring workflows, onboarding coordination and workforce administration by agreed scope."
+    },
+    {
+      "number": 3,
+      "slug": "international-payroll-outsourcing",
+      "title": "International Payroll Outsourcing Services | JobReady",
+      "h1": "International Payroll Operations for Growing Teams",
+      "tagline": "Coordinate multi-market payroll processes with clear responsibilities and local review."
+    },
+    {
+      "number": 4,
+      "slug": "global-people-platform",
+      "title": "Global Workforce Operations Support | JobReady",
+      "h1": "Coordinate Workforce Operations Across the Employee Journey",
+      "tagline": "Explore practical support from onboarding workflows to recurring payroll coordination."
+    },
+    {
+      "number": 5,
+      "slug": "dedicated-payroll-onboarding",
+      "title": "White-Glove Payroll Migration & Dedicated Onboarding | JobReady",
+      "h1": "Seamless Payroll Transition Led by Dedicated Integration Specialists",
+      "tagline": "We don't just hand you software; we engineer your setup."
+    },
+    {
+      "number": 6,
+      "slug": "india-statutory-payroll-compliance",
+      "title": "India Statutory Payroll Compliance (EPF, ESI, TDS, PT) | JobReady",
+      "h1": "Zero-Error Indian Statutory Payroll & Regulatory Management",
+      "tagline": "Automated tax filings, gratuity accruals, and labor law protection."
+    },
+    {
+      "number": 7,
+      "slug": "multi-currency-payroll-solutions",
+      "title": "Multi-Currency Global Payroll Disbursement | Fast & Transparent",
+      "h1": "Pay Global Teams On Time, Every Time, in Local Currencies",
+      "tagline": "Eliminate FX bottlenecks and cross-border banking delays."
+    },
+    {
+      "number": 8,
+      "slug": "global-contractor-management",
+      "title": "International Contractor Payroll & Compliance Platform | JobReady",
+      "h1": "Onboard, Manage, and Pay Global Contractors Without Misclassification Risk",
+      "tagline": "Invoicing and cross-border payment workflows, scoped to your approved processes."
+    },
+    {
+      "number": 9,
+      "slug": "payroll-outsourcing-for-startups",
+      "title": "Global Payroll Services for Scaling Startups | Fast & Compliant",
+      "h1": "Expand Across Borders Without Bloating Your Back-Office",
+      "tagline": "Agile people infrastructure built for hyper-growth teams."
+    },
+    {
+      "number": 10,
+      "slug": "enterprise-global-payroll",
+      "title": "Enterprise Global Payroll Consolidation | Multi-Region Reporting",
+      "h1": "High-Definition Precision for Complex Global Workforces",
+      "tagline": "Unified payroll analytics across APAC, EMEA, and the Americas."
+    },
+    {
+      "number": 11,
+      "slug": "hire-remote-teams-in-india",
+      "title": "Hire & Pay Remote Teams in India | End-to-End EOR & Payroll",
+      "h1": "Build Your Indian Engineering & Operations Hub Effortlessly",
+      "tagline": "Compliant hiring, benefits administration, and monthly payroll."
+    },
+    {
+      "number": 12,
+      "slug": "global-payroll-vs-local-entity",
+      "title": "Global EOR vs. Local Entity Setup in India | Cost & Speed Guide",
+      "h1": "Enter New Markets 10x Faster Without Subsidiary Overhead",
+      "tagline": "Strategic market-entry infrastructure for global leaders."
+    },
+    {
+      "number": 13,
+      "slug": "apac-payroll-outsourcing",
+      "title": "APAC & India Regional Payroll Services | Local Expertise",
+      "h1": "Master Asia-Pacific Payroll & Labor Regulations from One Hub",
+      "tagline": "In-country compliance specialists backing every pay cycle."
+    },
+    {
+      "number": 14,
+      "slug": "uk-us-companies-hiring-in-india",
+      "title": "India Payroll & EOR for US & UK Companies | JobReady Global",
+      "h1": "Seamless India Expansion for North American & European Enterprises",
+      "tagline": "Bridge time zones and tax codes with white-glove support."
+    },
+    {
+      "number": 15,
+      "slug": "global-benefits-administration",
+      "title": "International Employee Benefits & Insurance Administration | JobReady",
+      "h1": "Attract Top Global Talent with Localized Benefits Packages",
+      "tagline": "Benefits administration coordination aligned to your policies and local requirements."
+    },
+    {
+      "number": 16,
+      "slug": "cross-border-tax-compliance",
+      "title": "Cross-Border Payroll Tax & Labor Law Compliance | JobReady",
+      "h1": "Eliminate International Audit Risks with Automated Tax Precision",
+      "tagline": "Proactive regulatory updates across every jurisdiction."
+    },
+    {
+      "number": 17,
+      "slug": "payroll-data-security-governance",
+      "title": "Enterprise Payroll Security & Data Privacy Standards | JobReady",
+      "h1": "Bank-Grade Security for Your Most Sensitive Workforce Data",
+      "tagline": "Structured payroll data workflows with agreed access, review and documentation controls."
+    },
+    {
+      "number": 18,
+      "slug": "outsourced-hr-operations-india",
+      "title": "Outsourced HR & People Operations in India | JobReady BPO",
+      "h1": "Offload Administrative HR Work and Focus on Your Core Business",
+      "tagline": "End-to-end lifecycle management from offer letter to exit."
+    },
+    {
+      "number": 19,
+      "slug": "global-payroll-api-integrations",
+      "title": "HRIS & Accounting Payroll Integrations | Seamless Data Sync",
+      "h1": "Connect Your Global Payroll with Your Existing Finance Stack",
+      "tagline": "Zero manual double-entry; real-time general ledger sync."
+    },
+    {
+      "number": 20,
+      "slug": "hospitality-global-payroll",
+      "title": "Global Payroll for International Hotel & Travel Chains | JobReady",
+      "h1": "Specialized Multi-Property Payroll for Global Hospitality Brands",
+      "tagline": "Built for shift differentials, seasonal staff, and expat teams."
+    },
+    {
+      "number": 21,
+      "slug": "remote-workforce-compliance-audit",
+      "title": "International Workforce Compliance Audit & Risk Assessment | JobReady",
+      "h1": "De-Risk Your Distributed Team Before Regulatory Penalties Strike",
+      "tagline": "Comprehensive contract and statutory compliance verification."
+    },
+    {
+      "number": 22,
+      "slug": "global-payroll-for-tech-companies",
+      "title": "Global Payroll & EOR for SaaS & Tech Companies | JobReady",
+      "h1": "Scale Distributed Engineering Teams with Zero Friction",
+      "tagline": "Fast-track international offers and IP-protected contracts."
+    },
+    {
+      "number": 23,
+      "slug": "expatriate-payroll-management-india",
+      "title": "Expatriate Payroll & FRRO Compliance Services in India | JobReady",
+      "h1": "Seamless Payroll & Tax Structuring for International Expats in India",
+      "tagline": "Precision split-payroll and statutory filings."
+    },
+    {
+      "number": 24,
+      "slug": "payroll-reconciliation-reporting",
+      "title": "Automated Payroll Reconciliation & CFO Analytics | JobReady",
+      "h1": "Real-Time Global Labor Cost Visibility for Modern CFOs",
+      "tagline": "Consolidated multi-currency reporting in a single click."
+    },
+    {
+      "number": 25,
+      "slug": "switch-global-payroll-provider",
+      "title": "Switch Your Global Payroll Provider in 14 Days | Zero Downtime",
+      "h1": "Outgrown Your Legacy Payroll Vendor? Migrate with Zero Disruption",
+      "tagline": "Dedicated migration engineers handle every historical record."
+    },
+    {
+      "number": 26,
+      "slug": "travel-bpo-services-india",
+      "title": "Travel BPO Services India | 24/7 Reservations & Back-Office",
+      "h1": "High-Precision Travel Process Outsourcing for Global Brands",
+      "tagline": "Review service workflows, resourcing and customer experience opportunities."
+    },
+    {
+      "number": 27,
+      "slug": "gds-ticketing-support-services",
+      "title": "24/7 GDS Ticketing & Reissuance Support (Amadeus, Sabre, Galileo)",
+      "h1": "Expert GDS Desk Operations for Airlines, OTAs & TMCs",
+      "tagline": "Fare quote and ticket-change workflows coordinated to your review process."
+    },
+    {
+      "number": 28,
+      "slug": "amadeus-gds-outsourcing",
+      "title": "Amadeus GDS Reservation & Ticketing Outsourcing | JobReady",
+      "h1": "Certified Amadeus Specialists Running Your Booking Desk 24/7",
+      "tagline": "Seamless PNR management, queue handling, and schedule changes."
+    },
+    {
+      "number": 29,
+      "slug": "sabre-gds-back-office-support",
+      "title": "Sabre GDS Operations & Ticketing Support Services | JobReady",
+      "h1": "Maximize Sabre Efficiency with Dedicated Airline & Agency Teams",
+      "tagline": "Rapid ticket issuance, exchanges, and automated queue clearance."
+    },
+    {
+      "number": 30,
+      "slug": "galileo-travelport-support",
+      "title": "Galileo & Travelport GDS Support Outsourcing | JobReady BPO",
+      "h1": "Round-the-Clock Galileo Booking & Fulfillment Specialists",
+      "tagline": "Precision air, hotel, and car reservation management."
+    },
+    {
+      "number": 31,
+      "slug": "hospitality-back-office-services",
+      "title": "Hospitality Back-Office Outsourcing | Rate Loading & Reservations",
+      "h1": "Streamline Hotel & Resort Operations Behind the Scenes",
+      "tagline": "Reservations, contracting, audit, and guest support at scale."
+    },
+    {
+      "number": 32,
+      "slug": "hotel-rate-loading-contracting",
+      "title": "Hotel Rate Loading & Contracting Outsourcing | Bedbanks & DMCs",
+      "h1": "Careful Static and Dynamic Rate Loading for Hotels",
+      "tagline": "Faster time-to-market for seasonal contracts and promotions."
+    },
+    {
+      "number": 33,
+      "slug": "ota-customer-support-outsourcing",
+      "title": "OTA Customer Service Outsourcing | Omnichannel Travel Support",
+      "h1": "Omnichannel Voice, Chat & Email Support for Online Travel Agencies",
+      "tagline": "Turn post-booking disruptions into five-star brand loyalty."
+    },
+    {
+      "number": 34,
+      "slug": "dmc-back-office-outsourcing",
+      "title": "DMC Back-Office & Itinerary Operations Outsourcing | JobReady",
+      "h1": "Scale Your Destination Management Company Without Fixed Overhead",
+      "tagline": "Custom itinerary costing, supplier confirmations, and voucher ops."
+    },
+    {
+      "number": 35,
+      "slug": "travel-finance-billing-reconciliation",
+      "title": "Travel Accounting, BSP Reconciliation & Billing BPO | JobReady",
+      "h1": "Eliminate Revenue Leakage with Precision Travel Finance Outsourcing",
+      "tagline": "BSP/ARC reconciliation, vendor invoicing, and refund audits."
+    },
+    {
+      "number": 36,
+      "slug": "itinerary-planning-costing-desk",
+      "title": "Outsourced Custom Itinerary Planning & Quote Desk | JobReady",
+      "h1": "Deliver Bespoke Travel Proposals 3x Faster with Dedicated Planners",
+      "tagline": "Coordinate individual and group travel quotations within agreed service windows."
+    },
+    {
+      "number": 37,
+      "slug": "visa-travel-insurance-processing",
+      "title": "Visa Documentation & Travel Insurance Compliance BPO | JobReady",
+      "h1": "Zero-Rejection Visa Verification & Ancillary Document Processing",
+      "tagline": "Regulatory compliance checks for international outbound travelers."
+    },
+    {
+      "number": 38,
+      "slug": "multilingual-travel-call-center",
+      "title": "Multilingual Inbound & Outbound Travel Call Center | JobReady",
+      "h1": "Global Traveler Support Across Languages and Time Zones",
+      "tagline": "Empathetic, GDS-trained agents representing your brand voice."
+    },
+    {
+      "number": 39,
+      "slug": "airline-customer-service-bpo",
+      "title": "Airline Reservations, Disruption & Loyalty Support BPO | JobReady",
+      "h1": "Agile Contact Center Solutions for Commercial & Regional Airlines",
+      "tagline": "Rapid IROPS rebooking, baggage claims, and frequent flyer support."
+    },
+    {
+      "number": 40,
+      "slug": "corporate-travel-tmc-outsourcing",
+      "title": "Corporate Travel Management (TMC) Back-Office Support | JobReady",
+      "h1": "White-Label 24/7 Executive Travel Desk for Global TMCs",
+      "tagline": "Booking administration aligned with agreed travel policies, escalation steps and expense workflows."
+    },
+    {
+      "number": 41,
+      "slug": "cruise-ferry-booking-outsourcing",
+      "title": "Cruise & Ferry Reservations Back-Office Outsourcing | JobReady",
+      "h1": "Specialized Cruise Cabin Inventory, Group & Shore Excursion Support",
+      "tagline": "End-to-end booking administration for cruise lines and agencies."
+    },
+    {
+      "number": 42,
+      "slug": "travel-refunds-chargeback-management",
+      "title": "Travel Refund Processing & Chargeback Dispute BPO | JobReady",
+      "h1": "Protect Margins with Rapid Refund Calculation & Chargeback Defense",
+      "tagline": "Transparent audit trails and supplier recovery workflows."
+    },
+    {
+      "number": 43,
+      "slug": "tour-operator-sales-lead-desk",
+      "title": "Outsourced Travel Lead Generation & Sales Conversion Desk | JobReady",
+      "h1": "Convert More Travel Inquiries into Confirmed Bookings",
+      "tagline": "Rapid response times and structured CRM follow-up sequences."
+    },
+    {
+      "number": 44,
+      "slug": "hotel-central-reservation-office",
+      "title": "Outsourced Hotel Central Reservation Office (CRO) | JobReady",
+      "h1": "Capture Every Direct Booking with a 24/7 Branded Voice & Chat CRO",
+      "tagline": "Upsell room categories and maximize RevPAR effortlessly."
+    },
+    {
+      "number": 45,
+      "slug": "travel-crm-data-management",
+      "title": "Travel Client Data Entry, CRM Hygiene & Analytics BPO | JobReady",
+      "h1": "Turn Raw Booking Data into Actionable Commercial Intelligence",
+      "tagline": "Clean passenger profiles, vendor databases, and trend reports."
+    },
+    {
+      "number": 46,
+      "slug": "b2b-travel-portal-helpdesk",
+      "title": "B2B Travel Portal & Agent Helpdesk Outsourcing | JobReady",
+      "h1": "Dedicated Technical & Booking Support for Your Travel Agent Network",
+      "tagline": "Coordinate API issue triage, markup queries and wallet workflows."
+    },
+    {
+      "number": 47,
+      "slug": "car-rental-transfer-dispatch-bpo",
+      "title": "Global Car Rental & Airport Transfer Operations BPO | JobReady",
+      "h1": "24/7 Fleet Reservation, Dispatch Coordination & Vendor Support",
+      "tagline": "Seamless ground logistics across international gateways."
+    },
+    {
+      "number": 48,
+      "slug": "travel-quality-assurance-auditing",
+      "title": "Travel Booking QA & Regulatory Compliance Auditing | JobReady",
+      "h1": "Eliminate Costly Ticketing Mistakes Before Issuance",
+      "tagline": "Multi-point PNR, fare rule, and document compliance checks."
+    },
+    {
+      "number": 49,
+      "slug": "seasonal-peak-travel-support",
+      "title": "On-Demand Seasonal Travel BPO Scaling | Peak Holiday Surge",
+      "h1": "Scale Your Travel Support Team Up or Down with Zero Friction",
+      "tagline": "Pre-trained GDS and hospitality agents ready for peak seasons."
+    },
+    {
+      "number": 50,
+      "slug": "white-label-travel-concierge",
+      "title": "White-Label Luxury Travel Concierge Outsourcing | JobReady",
+      "h1": "24/7 High-Touch Concierge Services Under Your Brand Name",
+      "tagline": "Dining, local guides, VIP transfers, and real-time trip care."
+    },
+    {
+      "number": 51,
+      "slug": "india-tourism-representation-office",
+      "title": "India Representation Office for Global Tourism Boards & Brands",
+      "h1": "Your Dedicated Commercial & Marketing Headquarters in India",
+      "tagline": "Be everywhere in India’s travel market—from anywhere in the world."
+    },
+    {
+      "number": 52,
+      "slug": "destination-marketing-agency-india",
+      "title": "Destination Marketing Agency in India | NTOs, States & Cities",
+      "h1": "Turn Indian Outbound Demand into Measurable Visitor Arrivals",
+      "tagline": "Integrated trade, digital, PR, and roadshow campaigns across India."
+    },
+    {
+      "number": 53,
+      "slug": "hotel-representation-company-india",
+      "title": "International Hotel & Resort Representation in India | JobReady",
+      "h1": "Drive High-Yield Indian FIT, Wedding & MICE Room Nights",
+      "tagline": "Direct sales representation across India’s top outbound source cities."
+    },
+    {
+      "number": 54,
+      "slug": "international-gsa-services-india",
+      "title": "General Sales Agent (GSA) Services in India | Airlines & Cruises",
+      "h1": "Full-Service GSA Representation for Airlines, Cruises & Rail",
+      "tagline": "Trade distribution, ticketing support, and cargo/passenger growth."
+    },
+    {
+      "number": 55,
+      "slug": "travel-exhibitions-management-india",
+      "title": "Travel Exhibition & Trade Show Management in India | JobReady",
+      "h1": "Command the Spotlight at India’s Premier Travel Trade Expos",
+      "tagline": "End-to-end pavilion design, exhibitor ops, and buyer meetings."
+    },
+    {
+      "number": 56,
+      "slug": "multi-city-tourism-roadshows-india",
+      "title": "Multi-City Travel Trade Roadshows & Sales Missions in India",
+      "h1": "Connect Face-to-Face with India’s Top Outbound Travel Buyers",
+      "tagline": "Curated roadshows across Mumbai, Delhi NCR, Bengaluru, and Tier-2 hubs."
+    },
+    {
+      "number": 57,
+      "slug": "fam-trip-management-india",
+      "title": "Travel Trade, Media & Influencer FAM Trip Management | JobReady",
+      "h1": "Curated Familiarization Tours That Turn Indian Buyers into Advocates",
+      "tagline": "Complete vetting, itinerary logistics, and post-FAM ROI tracking."
+    },
+    {
+      "number": 58,
+      "slug": "dmo-representation-india",
+      "title": "DMO & Convention Bureau Representation in India | JobReady",
+      "h1": "Position Your Destination at the Forefront of Indian Outbound Growth",
+      "tagline": "Strategic trade training, co-op campaigns, and B2B partnerships."
+    },
+    {
+      "number": 59,
+      "slug": "mice-tourism-promotion-india",
+      "title": "Outbound MICE & Corporate Incentive Representation in India",
+      "h1": "Win High-Volume Indian Corporate Conferences & Incentive Groups",
+      "tagline": "Direct access to India’s top MICE planners and corporate procurement."
+    },
+    {
+      "number": 60,
+      "slug": "dmc-representation-india",
+      "title": "International DMC Sales Representation in India | JobReady",
+      "h1": "Expand Your DMC’s Indian Agent Network Without Opening an Office",
+      "tagline": "Daily sales calls, rate distribution, and quote follow-ups."
+    },
+    {
+      "number": 61,
+      "slug": "b2b-buyer-seller-meets-india",
+      "title": "B2B Travel Buyer-Seller Meets & Networking Events in India",
+      "h1": "Pre-Scheduled, High-Intent Appointments with Qualified Indian Buyers",
+      "tagline": "Structured B2B matchmaking engineered for immediate contracting."
+    },
+    {
+      "number": 62,
+      "slug": "tourism-pr-media-relations-india",
+      "title": "Tourism PR, Press Conferences & Travel Media Agency in India",
+      "h1": "Dominate Indian Travel Headlines and Luxury Lifestyle Media",
+      "tagline": "Press missions, crisis communications, and editorial placements."
+    },
+    {
+      "number": 63,
+      "slug": "luxury-travel-brand-representation",
+      "title": "Luxury Hospitality & Boutique Resort Representation in India",
+      "h1": "Connect Ultra-Luxury Properties with India’s HNI & Wedding Planners",
+      "tagline": "Bespoke showcases, private dinners, and concierge partnerships."
+    },
+    {
+      "number": 64,
+      "slug": "cruise-line-marketing-india",
+      "title": "Cruise Line Representation & Trade Marketing in India | JobReady",
+      "h1": "Accelerate Indian Cruise Passenger Bookings Across Global Itineraries",
+      "tagline": "Agent certification webinars, trade promotions, and GSA sales."
+    },
+    {
+      "number": 65,
+      "slug": "airline-route-launch-marketing-india",
+      "title": "Airline Route Launch & Aviation Marketing in India | JobReady",
+      "h1": "Fill New International Flights with High-Impact Indian Trade & PR Campaigns",
+      "tagline": "Inaugural events, TMC contracting, and consumer awareness."
+    },
+    {
+      "number": 66,
+      "slug": "indian-outbound-market-entry-strategy",
+      "title": "India Travel Market Entry Strategy & Intelligence | JobReady",
+      "h1": "Data-Driven Market Entry Blueprints for Global Tourism Brands",
+      "tagline": "Segment sizing, city prioritization, and channel partner mapping."
+    },
+    {
+      "number": 67,
+      "slug": "travel-agent-training-certification-india",
+      "title": "Indian Travel Agent Training, Workshops & Certification | JobReady",
+      "h1": "Equip 10,000+ Indian Travel Agents to Sell Your Destination Confidently",
+      "tagline": "Interactive roadshow workshops and digital learning modules."
+    },
+    {
+      "number": 68,
+      "slug": "destination-wedding-promotion-india",
+      "title": "Promote Your Destination for Indian Destination Weddings | JobReady",
+      "h1": "Capture India’s Booming Big-Fat Outbound Wedding Market",
+      "tagline": "Direct alliances with India’s elite wedding planners and hotels."
+    },
+    {
+      "number": 69,
+      "slug": "attractions-theme-parks-india-marketing",
+      "title": "Global Attractions & Theme Parks Representation in India",
+      "h1": "Drive Pre-Booked Indian Family & FIT Ticket Sales Year-Round",
+      "tagline": "OTA integrations, tour operator contracting, and digital buzz."
+    },
+    {
+      "number": 70,
+      "slug": "travel-tech-india-representation",
+      "title": "Travel Technology & SaaS Sales Representation in India | JobReady",
+      "h1": "Scale Your Travel Tech Platform Across Indian Agencies & Hotels",
+      "tagline": "Local B2B sales team, demos, and trade show representation."
+    },
+    {
+      "number": 71,
+      "slug": "tourism-influencer-marketing-india",
+      "title": "Indian Travel Influencer Campaigns & Creator Collaborations",
+      "h1": "Authentic Storytelling from India’s Highest-Converting Travel Creators",
+      "tagline": "Vetted creator curation, destination shoots, and performance tracking."
+    },
+    {
+      "number": 72,
+      "slug": "state-tourism-board-marketing-india",
+      "title": "State Tourism Promotion & Domestic Destination Marketing | JobReady",
+      "h1": "Showcase State Heritage, Eco-Tourism & Circuits to National Travelers",
+      "tagline": "Integrated digital campaigns, festivals, and travel mart pavilions."
+    },
+    {
+      "number": 73,
+      "slug": "hospitality-brand-launches-india",
+      "title": "Hotel & Destination Launch Events in India | JobReady Exhibitions",
+      "h1": "Unforgettable Market Debuts for International Hospitality Brands",
+      "tagline": "VIP galas, media previews, and trade showcase production."
+    },
+    {
+      "number": 74,
+      "slug": "travel-trade-lead-generation-india",
+      "title": "Outsourced B2B Travel Sales & Lead Generation in India | JobReady",
+      "h1": "Consistent Pipeline of Qualified Indian Tour Operator & MICE Leads",
+      "tagline": "Dedicated account managers working your CRM daily."
+    },
+    {
+      "number": 75,
+      "slug": "virtual-hybrid-travel-expos-india",
+      "title": "Hybrid & Digital Travel Trade Showcases in India | JobReady",
+      "h1": "Engage Indian Travel Buyers Year-Round Between Live Exhibitions",
+      "tagline": "Digital buyer-seller meets, webinars, and WhatsApp trade campaigns."
+    },
+    {
+      "number": 76,
+      "slug": "hospitality-recruitment-agency-india",
+      "title": "Hospitality Recruitment Agency India | Hotels, Airlines & Tourism",
+      "h1": "Source, Screen & Place Elite Hospitality Talent Across India & Abroad",
+      "tagline": "Industry-vetted professionals for luxury hotels, F&B, and aviation."
+    },
+    {
+      "number": 77,
+      "slug": "hotel-contractual-labour-staffing",
+      "title": "On-Demand Hotel & Tourism Contractual Labour | Seasonal Staffing",
+      "h1": "Agile Contractual Hospitality Staffing for Peak Seasons & Events",
+      "tagline": "Workforce onboarding and process alignment planned around your approved requirements."
+    },
+    {
+      "number": 78,
+      "slug": "talent-acquisition-outsourcing-rpo",
+      "title": "End-to-End Talent Acquisition & RPO Services | JobReady",
+      "h1": "Structured Recruitment, Evaluation & Onboarding for Growing Enterprises",
+      "tagline": "Coordinate candidate sourcing, screening and hiring hand-offs with dedicated specialists."
+    },
+    {
+      "number": 79,
+      "slug": "airline-aviation-recruitment-india",
+      "title": "Airline & Aviation Recruitment Consultancy in India | JobReady",
+      "h1": "High-Caliber Ground Staff, Ticketing & Commercial Aviation Talent",
+      "tagline": "Precision screening for airlines, GSAs, and airport operators."
+    },
+    {
+      "number": 80,
+      "slug": "overseas-hospitality-placement-india",
+      "title": "Overseas Hospitality Recruitment from India | Middle East & Europe",
+      "h1": "Supplying World-Class Indian Hospitality Professionals Globally",
+      "tagline": "End-to-end trade testing, documentation, and deployment."
+    },
+    {
+      "number": 81,
+      "slug": "travel-agency-staff-recruitment",
+      "title": "Travel Agency & DMC Recruitment Services | GDS-Certified Talent",
+      "h1": "Hire Pre-Vetted Amadeus, Sabre & Holiday Consultants Instantly",
+      "tagline": "Zero ramp-up time with domain-tested travel professionals."
+    },
+    {
+      "number": 82,
+      "slug": "hospitality-executive-search",
+      "title": "Executive Search for Hotels, Resorts & Travel Leaders | JobReady",
+      "h1": "Confidential Leadership Hiring for General Managers & Commercial Heads",
+      "tagline": "Deep industry network across Indian and international hospitality."
+    },
+    {
+      "number": 83,
+      "slug": "banquet-mice-event-staffing",
+      "title": "On-Demand Banquet, Exhibition & MICE Event Staffing | JobReady",
+      "h1": "Trained Hospitality & Event Crew for Conferences, Expos & Galas",
+      "tagline": "Polished guest-facing staff scaled to your event footprint."
+    },
+    {
+      "number": 84,
+      "slug": "workforce-planning-consultancy",
+      "title": "Hospitality & Service Workforce Planning Consultancy | JobReady",
+      "h1": "Optimize Labor Ratios and Seasonal Staffing Models",
+      "tagline": "Data-backed headcount forecasting for hotels and BPOs."
+    },
+    {
+      "number": 85,
+      "slug": "jobready-academy-tourism-training",
+      "title": "JobReady Academy | Travel, Tourism & Hospitality Training Programs",
+      "h1": "Bridge the Gap Between Classroom Education and Global Careers",
+      "tagline": "Practical, role-focused training with placement pathways shaped around employer needs."
+    },
+    {
+      "number": 86,
+      "slug": "gds-amadeus-sabre-certification-course",
+      "title": "GDS Ticketing & Reservation Training Course (Amadeus & Sabre)",
+      "h1": "Master Live GDS Platforms and Launch Your Global Travel Career",
+      "tagline": "Hands-on PNR, fare calculation, and airline ticketing workshops."
+    },
+    {
+      "number": 87,
+      "slug": "hospitality-internship-programs-india",
+      "title": "Paid Hospitality & Tourism Internship Programs | JobReady Academy",
+      "h1": "Real-World Hotel, Travel & BPO Internships for Aspiring Professionals",
+      "tagline": "Mentorship from active industry practitioners."
+    },
+    {
+      "number": 88,
+      "slug": "corporate-hospitality-upskilling",
+      "title": "Corporate Training & Upskilling for Hotels & Travel Teams",
+      "h1": "Elevate Guest Experience, GDS Speed & Sales Conversion Rates",
+      "tagline": "Customized training modules delivered on-site or virtually."
+    },
+    {
+      "number": 89,
+      "slug": "hotel-front-office-fb-training",
+      "title": "Hotel Front Office, Housekeeping & F&B Service Training | JobReady",
+      "h1": "Five-Star Service Standards Training for Emerging Hospitality Talent",
+      "tagline": "Grooming, communication, and PMS operational excellence."
+    },
+    {
+      "number": 90,
+      "slug": "jobready-tech-travel-platform-support",
+      "title": "JobReady Tech | Travel Booking System Administration & Integrations",
+      "h1": "Keep Your Travel Tech Stack Fast, Integrated & Bug-Free",
+      "tagline": "Dedicated system admins, API maintenance, and platform updates."
+    },
+    {
+      "number": 91,
+      "slug": "travel-booking-engine-maintenance",
+      "title": "Travel Booking Engine Maintenance & Technical Helpdesk | JobReady",
+      "h1": "24/7 Technical Administration for B2B & B2C Travel Portals",
+      "tagline": "Proactive uptime monitoring, supplier XML checks, and bug resolution."
+    },
+    {
+      "number": 92,
+      "slug": "travel-data-api-integration-services",
+      "title": "GDS, Hotel & Payment API Integration Services | JobReady Tech",
+      "h1": "Seamless Data Integrations Across Your Reservation Ecosystem",
+      "tagline": "Unify booking engines, CRMs, and accounting platforms."
+    },
+    {
+      "number": 93,
+      "slug": "coworking-spaces-patna-bihar",
+      "title": "Premium Co-Working Spaces in Patna, Bihar | JobReady Workspaces",
+      "h1": "Enterprise-Grade Shared Office Facilities for Startups & Remote Teams",
+      "tagline": "High-speed infrastructure, meeting rooms, and vibrant community."
+    },
+    {
+      "number": 94,
+      "slug": "managed-office-space-remote-teams",
+      "title": "Managed Office Spaces & Dedicated Seats for Remote Teams | JobReady",
+      "h1": "Plug-and-Play Satellite Offices Backed by Full BPO Infrastructure",
+      "tagline": "Flexible desks, IT support and day-to-day facility coordination."
+    },
+    {
+      "number": 95,
+      "slug": "startup-incubation-coworking-hub",
+      "title": "Startup Co-Working Hub & Business Centre | JobReady",
+      "h1": "Where Bihar’s Fastest-Growing Founders and Global Teams Collaborate",
+      "tagline": "Flexible memberships, event spaces, and business support services."
+    },
+    {
+      "number": 96,
+      "slug": "bpo-outsourcing-company-patna-bihar",
+      "title": "BPO & Customer Support Outsourcing Company in Patna, Bihar",
+      "h1": "High-Efficiency Voice, Chat & Back-Office Operations from Patna",
+      "tagline": "Cost-advantaged, college-educated talent with low attrition."
+    },
+    {
+      "number": 97,
+      "slug": "omnichannel-customer-support-bpo",
+      "title": "24/7 Inbound & Outbound Customer Support Outsourcing | JobReady",
+      "h1": "Deliver Effortless Customer Experiences Across Phone, Email & Chat",
+      "tagline": "SLA-driven service desks for service-driven global brands."
+    },
+    {
+      "number": 98,
+      "slug": "b2b-sales-outsourcing-partner",
+      "title": "Outsourced B2B Sales, CRM & Account Management | JobReady",
+      "h1": "Extend Your Commercial Footprint Without Adding Fixed Headcount",
+      "tagline": "Dedicated SDRs, appointment setting, and pipeline reporting."
+    },
+    {
+      "number": 99,
+      "slug": "integrated-marketing-services-travel",
+      "title": "Digital, SEO, WhatsApp & Performance Marketing for Travel Brands",
+      "h1": "Full-Funnel Growth Marketing Engineered for Tourism & Hospitality",
+      "tagline": "High-converting campaigns, graphic design, and marketing automation."
+    },
+    {
+      "number": 100,
+      "slug": "partner-with-jobready-bpo",
+      "title": "Strategic Partnerships, Franchises & Global Alliances | JobReady",
+      "h1": "Partner with JobReady to Scale Across Travel, Talent & Global Payroll",
+      "tagline": "Joint ventures, representation mandates, and enterprise BPO alliances."
+    }
+  ],
+  "keywords": [
+    {
+      "number": 1,
+      "keyword": "global payroll services",
+      "monthlySearches": 22800,
+      "intent": "Commercial",
+      "difficulty": 78,
+      "cpcUsd": 14.5
+    },
+    {
+      "number": 2,
+      "keyword": "employer of record india",
+      "monthlySearches": 14800,
+      "intent": "Transactional",
+      "difficulty": 68,
+      "cpcUsd": 16.2
+    },
+    {
+      "number": 3,
+      "keyword": "international payroll services",
+      "monthlySearches": 9900,
+      "intent": "Commercial",
+      "difficulty": 72,
+      "cpcUsd": 13.8
+    },
+    {
+      "number": 4,
+      "keyword": "payroll outsourcing companies in india",
+      "monthlySearches": 8100,
+      "intent": "Commercial",
+      "difficulty": 58,
+      "cpcUsd": 6.4
+    },
+    {
+      "number": 5,
+      "keyword": "global payroll providers",
+      "monthlySearches": 6600,
+      "intent": "Commercial",
+      "difficulty": 74,
+      "cpcUsd": 15.1
+    },
+    {
+      "number": 6,
+      "keyword": "payroll services for small business",
+      "monthlySearches": 6600,
+      "intent": "Commercial",
+      "difficulty": 65,
+      "cpcUsd": 11.2
+    },
+    {
+      "number": 7,
+      "keyword": "multi country payroll software",
+      "monthlySearches": 5400,
+      "intent": "Commercial",
+      "difficulty": 69,
+      "cpcUsd": 14
+    },
+    {
+      "number": 8,
+      "keyword": "hire remote employees in india",
+      "monthlySearches": 4400,
+      "intent": "Transactional",
+      "difficulty": 54,
+      "cpcUsd": 12.5
+    },
+    {
+      "number": 9,
+      "keyword": "global workforce management platform",
+      "monthlySearches": 3600,
+      "intent": "Commercial",
+      "difficulty": 64,
+      "cpcUsd": 13.4
+    },
+    {
+      "number": 10,
+      "keyword": "international contractor payroll",
+      "monthlySearches": 2900,
+      "intent": "Transactional",
+      "difficulty": 59,
+      "cpcUsd": 11.8
+    },
+    {
+      "number": 11,
+      "keyword": "statutory compliance payroll india",
+      "monthlySearches": 2900,
+      "intent": "Commercial",
+      "difficulty": 42,
+      "cpcUsd": 4.9
+    },
+    {
+      "number": 12,
+      "keyword": "cross border payroll solutions",
+      "monthlySearches": 2400,
+      "intent": "Commercial",
+      "difficulty": 61,
+      "cpcUsd": 12.9
+    },
+    {
+      "number": 13,
+      "keyword": "payroll companies near me",
+      "monthlySearches": 1900,
+      "intent": "Transactional",
+      "difficulty": 48,
+      "cpcUsd": 9.5
+    },
+    {
+      "number": 14,
+      "keyword": "global people platform",
+      "monthlySearches": 1600,
+      "intent": "Commercial",
+      "difficulty": 52,
+      "cpcUsd": 10.4
+    },
+    {
+      "number": 15,
+      "keyword": "outsourced payroll processing india",
+      "monthlySearches": 1600,
+      "intent": "Transactional",
+      "difficulty": 44,
+      "cpcUsd": 5.2
+    },
+    {
+      "number": 16,
+      "keyword": "multi currency payroll services",
+      "monthlySearches": 1300,
+      "intent": "Commercial",
+      "difficulty": 55,
+      "cpcUsd": 11.6
+    },
+    {
+      "number": 17,
+      "keyword": "international employee onboarding services",
+      "monthlySearches": 1300,
+      "intent": "Commercial",
+      "difficulty": 47,
+      "cpcUsd": 9.8
+    },
+    {
+      "number": 18,
+      "keyword": "global hr and payroll outsourcing",
+      "monthlySearches": 1000,
+      "intent": "Commercial",
+      "difficulty": 58,
+      "cpcUsd": 12.1
+    },
+    {
+      "number": 19,
+      "keyword": "entity setup vs employer of record india",
+      "monthlySearches": 880,
+      "intent": "Informational",
+      "difficulty": 36,
+      "cpcUsd": 8.7
+    },
+    {
+      "number": 20,
+      "keyword": "dedicated payroll onboarding support",
+      "monthlySearches": 720,
+      "intent": "Transactional",
+      "difficulty": 31,
+      "cpcUsd": 7.9
+    },
+    {
+      "number": 21,
+      "keyword": "remote team payroll compliance india",
+      "monthlySearches": 720,
+      "intent": "Commercial",
+      "difficulty": 39,
+      "cpcUsd": 8.4
+    },
+    {
+      "number": 22,
+      "keyword": "epf esi tds payroll outsourcing india",
+      "monthlySearches": 590,
+      "intent": "Transactional",
+      "difficulty": 29,
+      "cpcUsd": 3.8
+    },
+    {
+      "number": 23,
+      "keyword": "global payroll services for startups",
+      "monthlySearches": 590,
+      "intent": "Commercial",
+      "difficulty": 45,
+      "cpcUsd": 10.2
+    },
+    {
+      "number": 24,
+      "keyword": "white glove payroll migration services",
+      "monthlySearches": 480,
+      "intent": "Transactional",
+      "difficulty": 28,
+      "cpcUsd": 9.1
+    },
+    {
+      "number": 25,
+      "keyword": "international payroll tax compliance",
+      "monthlySearches": 480,
+      "intent": "Commercial",
+      "difficulty": 51,
+      "cpcUsd": 11.5
+    },
+    {
+      "number": 26,
+      "keyword": "travel bpo services india",
+      "monthlySearches": 4400,
+      "intent": "Commercial",
+      "difficulty": 41,
+      "cpcUsd": 5.6
+    },
+    {
+      "number": 27,
+      "keyword": "travel agency outsourcing",
+      "monthlySearches": 3600,
+      "intent": "Commercial",
+      "difficulty": 38,
+      "cpcUsd": 6.2
+    },
+    {
+      "number": 28,
+      "keyword": "gds ticketing support services",
+      "monthlySearches": 2900,
+      "intent": "Transactional",
+      "difficulty": 32,
+      "cpcUsd": 4.8
+    },
+    {
+      "number": 29,
+      "keyword": "amadeus gds booking support",
+      "monthlySearches": 2400,
+      "intent": "Commercial",
+      "difficulty": 35,
+      "cpcUsd": 4.1
+    },
+    {
+      "number": 30,
+      "keyword": "hospitality back office outsourcing",
+      "monthlySearches": 2400,
+      "intent": "Commercial",
+      "difficulty": 37,
+      "cpcUsd": 5.9
+    },
+    {
+      "number": 31,
+      "keyword": "travel customer support outsourcing",
+      "monthlySearches": 1900,
+      "intent": "Commercial",
+      "difficulty": 43,
+      "cpcUsd": 6.5
+    },
+    {
+      "number": 32,
+      "keyword": "24/7 travel helpdesk outsourcing",
+      "monthlySearches": 1600,
+      "intent": "Transactional",
+      "difficulty": 34,
+      "cpcUsd": 5.4
+    },
+    {
+      "number": 33,
+      "keyword": "hotel reservations outsourcing india",
+      "monthlySearches": 1600,
+      "intent": "Commercial",
+      "difficulty": 36,
+      "cpcUsd": 5.1
+    },
+    {
+      "number": 34,
+      "keyword": "airline ticketing bpo india",
+      "monthlySearches": 1300,
+      "intent": "Commercial",
+      "difficulty": 33,
+      "cpcUsd": 4.7
+    },
+    {
+      "number": 35,
+      "keyword": "sabre gds outsourcing services",
+      "monthlySearches": 1300,
+      "intent": "Transactional",
+      "difficulty": 29,
+      "cpcUsd": 4.3
+    },
+    {
+      "number": 36,
+      "keyword": "travel itinerary management outsourcing",
+      "monthlySearches": 1000,
+      "intent": "Commercial",
+      "difficulty": 27,
+      "cpcUsd": 3.9
+    },
+    {
+      "number": 37,
+      "keyword": "dmc back office support india",
+      "monthlySearches": 1000,
+      "intent": "Commercial",
+      "difficulty": 25,
+      "cpcUsd": 4.6
+    },
+    {
+      "number": 38,
+      "keyword": "hotel rate loading outsourcing",
+      "monthlySearches": 880,
+      "intent": "Transactional",
+      "difficulty": 21,
+      "cpcUsd": 4.2
+    },
+    {
+      "number": 39,
+      "keyword": "travel billing and reconciliation bpo",
+      "monthlySearches": 880,
+      "intent": "Commercial",
+      "difficulty": 26,
+      "cpcUsd": 5.3
+    },
+    {
+      "number": 40,
+      "keyword": "galileo gds reservation support",
+      "monthlySearches": 720,
+      "intent": "Transactional",
+      "difficulty": 24,
+      "cpcUsd": 3.8
+    },
+    {
+      "number": 41,
+      "keyword": "visa processing support outsourcing",
+      "monthlySearches": 720,
+      "intent": "Commercial",
+      "difficulty": 31,
+      "cpcUsd": 4.5
+    },
+    {
+      "number": 42,
+      "keyword": "multilingual travel call center india",
+      "monthlySearches": 590,
+      "intent": "Commercial",
+      "difficulty": 39,
+      "cpcUsd": 6.1
+    },
+    {
+      "number": 43,
+      "keyword": "tour operator back office services",
+      "monthlySearches": 590,
+      "intent": "Commercial",
+      "difficulty": 28,
+      "cpcUsd": 4.4
+    },
+    {
+      "number": 44,
+      "keyword": "travel refund and chargeback processing",
+      "monthlySearches": 480,
+      "intent": "Transactional",
+      "difficulty": 22,
+      "cpcUsd": 4.9
+    },
+    {
+      "number": 45,
+      "keyword": "ota customer service outsourcing",
+      "monthlySearches": 480,
+      "intent": "Commercial",
+      "difficulty": 35,
+      "cpcUsd": 5.8
+    },
+    {
+      "number": 46,
+      "keyword": "travel booking engine technical support",
+      "monthlySearches": 390,
+      "intent": "Commercial",
+      "difficulty": 27,
+      "cpcUsd": 5.1
+    },
+    {
+      "number": 47,
+      "keyword": "hotel contracting support services",
+      "monthlySearches": 390,
+      "intent": "Commercial",
+      "difficulty": 23,
+      "cpcUsd": 4.6
+    },
+    {
+      "number": 48,
+      "keyword": "cruise booking back office outsourcing",
+      "monthlySearches": 320,
+      "intent": "Commercial",
+      "difficulty": 19,
+      "cpcUsd": 4.2
+    },
+    {
+      "number": 49,
+      "keyword": "corporate travel desk outsourcing",
+      "monthlySearches": 320,
+      "intent": "Transactional",
+      "difficulty": 30,
+      "cpcUsd": 6.8
+    },
+    {
+      "number": 50,
+      "keyword": "travel data entry and crm management",
+      "monthlySearches": 260,
+      "intent": "Commercial",
+      "difficulty": 20,
+      "cpcUsd": 3.5
+    },
+    {
+      "number": 51,
+      "keyword": "destination marketing agency india",
+      "monthlySearches": 3600,
+      "intent": "Commercial",
+      "difficulty": 39,
+      "cpcUsd": 5.4
+    },
+    {
+      "number": 52,
+      "keyword": "tourism representation company india",
+      "monthlySearches": 2900,
+      "intent": "Commercial",
+      "difficulty": 34,
+      "cpcUsd": 6.1
+    },
+    {
+      "number": 53,
+      "keyword": "hotel representation company india",
+      "monthlySearches": 2400,
+      "intent": "Commercial",
+      "difficulty": 36,
+      "cpcUsd": 5.8
+    },
+    {
+      "number": 54,
+      "keyword": "international travel exhibitions india",
+      "monthlySearches": 2400,
+      "intent": "Informational",
+      "difficulty": 42,
+      "cpcUsd": 3.9
+    },
+    {
+      "number": 55,
+      "keyword": "mice event management company india",
+      "monthlySearches": 2100,
+      "intent": "Commercial",
+      "difficulty": 45,
+      "cpcUsd": 6.7
+    },
+    {
+      "number": 56,
+      "keyword": "gsa airline representation india",
+      "monthlySearches": 1900,
+      "intent": "Commercial",
+      "difficulty": 31,
+      "cpcUsd": 6.4
+    },
+    {
+      "number": 57,
+      "keyword": "tourism board representation india",
+      "monthlySearches": 1600,
+      "intent": "Commercial",
+      "difficulty": 28,
+      "cpcUsd": 6.9
+    },
+    {
+      "number": 58,
+      "keyword": "dmo representation in india",
+      "monthlySearches": 1300,
+      "intent": "Commercial",
+      "difficulty": 24,
+      "cpcUsd": 6.5
+    },
+    {
+      "number": 59,
+      "keyword": "travel trade roadshows india",
+      "monthlySearches": 1300,
+      "intent": "Commercial",
+      "difficulty": 27,
+      "cpcUsd": 4.8
+    },
+    {
+      "number": 60,
+      "keyword": "b2b travel buyer seller meet india",
+      "monthlySearches": 1000,
+      "intent": "Transactional",
+      "difficulty": 25,
+      "cpcUsd": 4.5
+    },
+    {
+      "number": 61,
+      "keyword": "fam trip management agency india",
+      "monthlySearches": 880,
+      "intent": "Commercial",
+      "difficulty": 21,
+      "cpcUsd": 4.2
+    },
+    {
+      "number": 62,
+      "keyword": "india sales office for international hotels",
+      "monthlySearches": 880,
+      "intent": "Transactional",
+      "difficulty": 22,
+      "cpcUsd": 6.3
+    },
+    {
+      "number": 63,
+      "keyword": "travel trade marketing agency india",
+      "monthlySearches": 720,
+      "intent": "Commercial",
+      "difficulty": 29,
+      "cpcUsd": 5.1
+    },
+    {
+      "number": 64,
+      "keyword": "luxury hotel sales representation india",
+      "monthlySearches": 720,
+      "intent": "Commercial",
+      "difficulty": 26,
+      "cpcUsd": 6.8
+    },
+    {
+      "number": 65,
+      "keyword": "outbound travel market entry india",
+      "monthlySearches": 590,
+      "intent": "Commercial",
+      "difficulty": 23,
+      "cpcUsd": 5.7
+    },
+    {
+      "number": 66,
+      "keyword": "tourism pr and media agency india",
+      "monthlySearches": 590,
+      "intent": "Commercial",
+      "difficulty": 33,
+      "cpcUsd": 4.9
+    },
+    {
+      "number": 67,
+      "keyword": "international dmc representation india",
+      "monthlySearches": 480,
+      "intent": "Commercial",
+      "difficulty": 20,
+      "cpcUsd": 5.5
+    },
+    {
+      "number": 68,
+      "keyword": "travel exhibition booth management india",
+      "monthlySearches": 480,
+      "intent": "Transactional",
+      "difficulty": 24,
+      "cpcUsd": 4.1
+    },
+    {
+      "number": 69,
+      "keyword": "destination promotion agency india",
+      "monthlySearches": 390,
+      "intent": "Commercial",
+      "difficulty": 27,
+      "cpcUsd": 4.6
+    },
+    {
+      "number": 70,
+      "keyword": "cruise line representation india",
+      "monthlySearches": 390,
+      "intent": "Commercial",
+      "difficulty": 19,
+      "cpcUsd": 5.9
+    },
+    {
+      "number": 71,
+      "keyword": "tourism sales mission organizer india",
+      "monthlySearches": 320,
+      "intent": "Transactional",
+      "difficulty": 18,
+      "cpcUsd": 4.7
+    },
+    {
+      "number": 72,
+      "keyword": "b2b travel lead generation india",
+      "monthlySearches": 320,
+      "intent": "Commercial",
+      "difficulty": 25,
+      "cpcUsd": 5.2
+    },
+    {
+      "number": 73,
+      "keyword": "convention bureau representation india",
+      "monthlySearches": 260,
+      "intent": "Commercial",
+      "difficulty": 17,
+      "cpcUsd": 5.8
+    },
+    {
+      "number": 74,
+      "keyword": "travel influencer fam tour india",
+      "monthlySearches": 260,
+      "intent": "Commercial",
+      "difficulty": 22,
+      "cpcUsd": 3.7
+    },
+    {
+      "number": 75,
+      "keyword": "hospitality showcase event organizer",
+      "monthlySearches": 210,
+      "intent": "Transactional",
+      "difficulty": 19,
+      "cpcUsd": 4.4
+    },
+    {
+      "number": 76,
+      "keyword": "hospitality recruitment agency india",
+      "monthlySearches": 6600,
+      "intent": "Commercial",
+      "difficulty": 48,
+      "cpcUsd": 4.2
+    },
+    {
+      "number": 77,
+      "keyword": "hotel staffing agency india",
+      "monthlySearches": 4400,
+      "intent": "Commercial",
+      "difficulty": 42,
+      "cpcUsd": 3.9
+    },
+    {
+      "number": 78,
+      "keyword": "coworking space in patna",
+      "monthlySearches": 3600,
+      "intent": "Transactional",
+      "difficulty": 35,
+      "cpcUsd": 2.8
+    },
+    {
+      "number": 79,
+      "keyword": "travel and tourism courses with placement",
+      "monthlySearches": 3600,
+      "intent": "Commercial",
+      "difficulty": 46,
+      "cpcUsd": 3.1
+    },
+    {
+      "number": 80,
+      "keyword": "contractual manpower supply india",
+      "monthlySearches": 2900,
+      "intent": "Commercial",
+      "difficulty": 44,
+      "cpcUsd": 3.5
+    },
+    {
+      "number": 81,
+      "keyword": "airline recruitment consultancy india",
+      "monthlySearches": 2400,
+      "intent": "Commercial",
+      "difficulty": 47,
+      "cpcUsd": 3.8
+    },
+    {
+      "number": 82,
+      "keyword": "hospitality internship programs india",
+      "monthlySearches": 1900,
+      "intent": "Informational",
+      "difficulty": 38,
+      "cpcUsd": 2.2
+    },
+    {
+      "number": 83,
+      "keyword": "talent acquisition outsourcing india",
+      "monthlySearches": 1900,
+      "intent": "Commercial",
+      "difficulty": 51,
+      "cpcUsd": 5.6
+    },
+    {
+      "number": 84,
+      "keyword": "seasonal hotel staff outsourcing",
+      "monthlySearches": 1300,
+      "intent": "Transactional",
+      "difficulty": 29,
+      "cpcUsd": 3.4
+    },
+    {
+      "number": 85,
+      "keyword": "gds amadeus training institute india",
+      "monthlySearches": 1300,
+      "intent": "Commercial",
+      "difficulty": 34,
+      "cpcUsd": 2.6
+    },
+    {
+      "number": 86,
+      "keyword": "shared office space for startups bihar",
+      "monthlySearches": 1000,
+      "intent": "Transactional",
+      "difficulty": 26,
+      "cpcUsd": 2.4
+    },
+    {
+      "number": 87,
+      "keyword": "recruitment process outsourcing rpo india",
+      "monthlySearches": 1000,
+      "intent": "Commercial",
+      "difficulty": 53,
+      "cpcUsd": 6.1
+    },
+    {
+      "number": 88,
+      "keyword": "overseas hospitality recruitment india",
+      "monthlySearches": 880,
+      "intent": "Commercial",
+      "difficulty": 39,
+      "cpcUsd": 4.1
+    },
+    {
+      "number": 89,
+      "keyword": "managed office space for remote teams",
+      "monthlySearches": 880,
+      "intent": "Commercial",
+      "difficulty": 37,
+      "cpcUsd": 3.9
+    },
+    {
+      "number": 90,
+      "keyword": "travel agency staff recruitment india",
+      "monthlySearches": 720,
+      "intent": "Commercial",
+      "difficulty": 28,
+      "cpcUsd": 3.3
+    },
+    {
+      "number": 91,
+      "keyword": "bpo customer support outsourcing patna",
+      "monthlySearches": 720,
+      "intent": "Commercial",
+      "difficulty": 22,
+      "cpcUsd": 3.1
+    },
+    {
+      "number": 92,
+      "keyword": "hospitality training and placement academy",
+      "monthlySearches": 590,
+      "intent": "Commercial",
+      "difficulty": 31,
+      "cpcUsd": 2.5
+    },
+    {
+      "number": 93,
+      "keyword": "on demand hotel contractual labour",
+      "monthlySearches": 480,
+      "intent": "Transactional",
+      "difficulty": 21,
+      "cpcUsd": 3.2
+    },
+    {
+      "number": 94,
+      "keyword": "travel technology system administration",
+      "monthlySearches": 480,
+      "intent": "Commercial",
+      "difficulty": 26,
+      "cpcUsd": 4.7
+    },
+    {
+      "number": 95,
+      "keyword": "executive search hospitality india",
+      "monthlySearches": 390,
+      "intent": "Commercial",
+      "difficulty": 33,
+      "cpcUsd": 4.9
+    },
+    {
+      "number": 96,
+      "keyword": "bpo outsourcing company in bihar",
+      "monthlySearches": 390,
+      "intent": "Commercial",
+      "difficulty": 18,
+      "cpcUsd": 2.9
+    },
+    {
+      "number": 97,
+      "keyword": "corporate coworking hub india",
+      "monthlySearches": 320,
+      "intent": "Commercial",
+      "difficulty": 32,
+      "cpcUsd": 3.4
+    },
+    {
+      "number": 98,
+      "keyword": "tourism workforce planning consultancy",
+      "monthlySearches": 260,
+      "intent": "Commercial",
+      "difficulty": 20,
+      "cpcUsd": 4.3
+    },
+    {
+      "number": 99,
+      "keyword": "travel crm & api integration services",
+      "monthlySearches": 260,
+      "intent": "Commercial",
+      "difficulty": 24,
+      "cpcUsd": 5.2
+    },
+    {
+      "number": 100,
+      "keyword": "hospitality front office training program",
+      "monthlySearches": 210,
+      "intent": "Informational",
+      "difficulty": 23,
+      "cpcUsd": 2.1
+    }
+  ]
+}
