@@ -43,7 +43,7 @@ export default function HomePage() {
           <div className="wrap global-hero-grid">
             <div className="global-hero-copy">
               <span className="eyebrow">PEOPLE OPERATIONS WITHOUT BORDERS</span>
-              <h1>Hire, manage, pay—<br />anyone, anywhere.</h1>
+              <h1>Build Your back-office team Borderless -<br /><span>save 40% on CapEx &amp; OpEx.</span></h1>
               <p className="hero-copy">JobReady helps growing teams coordinate hiring, onboarding and workforce operations across markets—with clear processes, thoughtful support and less complexity.</p>
               <div className="hero-actions">
                 <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Book%20a%20JobReady%20demo">Get a demo <ArrowRight size={16} aria-hidden="true" /></a>
