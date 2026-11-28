@@ -1,3 +1,4 @@
+import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
 import { ServiceDirectory } from "@/components/jobready/service-directory"
@@ -5,9 +6,9 @@ import { SiteShell } from "@/components/jobready/site-chrome"
 import { industries } from "@/lib/jobready-industries"
 
 const servicePillars = [
-  { title: "Business process outsourcing", text: "Flexible front- and back-office support, built around your workflows, quality checks and customer promises.", href: "/omnichannel-customer-support-bpo", icon: Workflow },
+  { title: "Business process outsourcing", text: "Flexible front- and back-office support, built around your workflows, quality checks and customer promises.", href: "/back-office-outsourcing-india", icon: Workflow },
   { title: "Travel & hospitality operations", text: "Reservations, GDS/CRS workflows, guest communications and travel finance support.", href: "/travel-bpo-services-india", icon: Plane },
-  { title: "Global payroll & workforce", text: "Explore payroll, onboarding and workforce operations by market and engagement scope.", href: "/global-payroll-services", icon: Users },
+  { title: "Global payroll & workforce", text: "Explore payroll, onboarding and workforce operations by market and engagement scope.", href: "/payroll-administration-outsourcing-india", icon: Users },
   { title: "Talent & contractual staffing", text: "Recruitment, workforce planning and hospitality talent programmes for growing teams.", href: "/hospitality-recruitment-agency-india", icon: BriefcaseBusiness },
   { title: "Destination marketing & exhibitions", text: "India representation, travel-trade roadshows and destination growth programmes.", href: "/india-tourism-representation-office", icon: Building2 },
   { title: "Technology & managed support", text: "Travel platform administration, support desk operations and system integration services.", href: "/jobready-tech-travel-platform-support", icon: MonitorCog },
@@ -121,6 +122,14 @@ export default function HomePage() {
             <div className="section-heading">
               <div><p className="section-kicker">100 SERVICE LANDING PAGES</p><h2>Find the capability that fits.</h2></div>
               <p>Browse the complete JobReady service catalogue by topic. Each page explains an area of support and links to related capabilities.</p>
+            </div>
+            <div className="related-grid">
+              {featuredServices.map(({ slug, title, outcome }) => (
+                <Link className="related-card" key={slug} href={`/${slug}`}>
+                  <h3>{title}</h3>
+                  <p>{outcome}</p>
+                </Link>
+              ))}
             </div>
             <ServiceDirectory />
           </div>
