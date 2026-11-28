@@ -308,3 +308,35 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+.global-hero { background: #B9DEFC; color: #07142F; }
+.global-hero::before, .global-hero::after { display: none; }
+.global-hero-grid { position: relative; display: grid; grid-template-columns: .86fr 1.14fr; align-items: center; gap: clamp(35px, 6vw, 78px); min-height: 560px; padding-block: 48px 56px; }
+.global-hero .eyebrow { color: #1B3A65; }
+.global-hero .eyebrow::before { background: #153EEA; }
+.global-hero-copy h1 { max-width: 510px; margin: 25px 0 18px; font-size: clamp(42px, 5.15vw, 66px); font-weight: 600; line-height: 1.04; letter-spacing: -3.2px; }
+.global-hero .hero-copy { max-width: 490px; margin: 0; color: #172D4C; font-size: 16px; line-height: 1.7; }
+.global-hero .hero-actions { margin-top: 28px; }
+.global-hero .button-primary { background: #181242; color: #fff; border-radius: 999px; }
+.global-hero .button-secondary { border-color: #181242; color: #181242; background: #fff; border-radius: 999px; }
+.global-hero .button-secondary:hover { background: #EDF5FF; }
+.global-hero-visual { position: relative; min-width: 0; }
+.global-hero-visual img { display: block; width: 100%; aspect-ratio: 1.43; object-fit: cover; border-radius: 2px; box-shadow: 0 20px 55px rgba(27,65,119,.14); }
+.visual-badge { position: absolute; right: 17px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 13px; border: 1px solid rgba(255,255,255,.65); border-radius: 999px; background: rgba(255,255,255,.9); color: #13294B; font-size: 11px; font-weight: 700; box-shadow: 0 8px 24px rgba(20,48,87,.1); }
+.badge-dot { width: 8px; height: 8px; border-radius: 50%; background: #2655F5; }
+.global-proof { background: #fff; border-bottom: 1px solid var(--jr-border); }
+.global-proof-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; padding-block: 30px; text-align: center; }
+.global-proof-grid div { display: flex; flex-direction: column; gap: 5px; }
+.global-proof-grid strong { color: #171717; font-size: clamp(24px, 3vw, 34px); font-weight: 700; line-height: 1.1; letter-spacing: -1.3px; }
+.global-proof-grid span { color: #293449; font-size: 12px; line-height: 1.5; }
+
+@media (max-width: 720px) {
+  .global-hero-grid { grid-template-columns: 1fr; gap: 30px; min-height: 0; padding-block: 46px 38px; }
+  .global-hero-copy h1 { margin-top: 19px; font-size: clamp(39px, 10vw, 54px); letter-spacing: -2.4px; }
+  .global-hero .hero-copy { font-size: 14px; }
+  .global-hero-visual img { aspect-ratio: 1.25; }
+  .visual-badge { right: 10px; bottom: 10px; font-size: 10px; }
+  .global-proof-grid { grid-template-columns: repeat(2,1fr); gap: 20px 12px; padding-block: 25px; }
+  .global-proof-grid strong { font-size: 25px; }
+  .global-proof-grid span { font-size: 11px; }
+}

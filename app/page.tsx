@@ -39,36 +39,30 @@ export default function HomePage() {
   return (
     <SiteShell>
       <main>
-        <section className="hero">
-          <div className="wrap hero-grid">
-            <div>
-              <span className="eyebrow">THE OPERATIONS PARTNER FOR WHAT&apos;S NEXT</span>
-              <h1>The work behind your growth. <em>Handled.</em></h1>
-              <p className="hero-copy">JobReady Business Outsourcing brings people, process and practical technology together—so ambitious teams can deliver better service, strengthen their operations and grow with intention.</p>
+        <section className="hero global-hero">
+          <div className="wrap global-hero-grid">
+            <div className="global-hero-copy">
+              <span className="eyebrow">PEOPLE OPERATIONS WITHOUT BORDERS</span>
+              <h1>Hire, manage, pay—<br />anyone, anywhere.</h1>
+              <p className="hero-copy">JobReady helps growing teams coordinate hiring, onboarding and workforce operations across markets—with clear processes, thoughtful support and less complexity.</p>
               <div className="hero-actions">
-                <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Discuss%20a%20JobReady%20engagement">Plan your next move <ArrowRight size={16} aria-hidden="true" /></a>
-                <a className="button-secondary" href="tel:+919172712982">Speak with our team <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Book%20a%20JobReady%20demo">Get a demo <ArrowRight size={16} aria-hidden="true" /></a>
+                <a className="button-secondary" href="tel:+919172712982">Speak to sales <ArrowUpRight size={15} aria-hidden="true" /></a>
               </div>
-              <p className="hero-note">B2B outsourcing · India-based delivery · International partnerships</p>
             </div>
-            <div className="hero-art" aria-hidden="true">
-              <div className="art-halo">
-                <div className="art-center"><span className="brand-mark"><i /><i /><i /><i /></span></div>
-                <div className="art-node art-node-one"><span>01 / People</span>Ready teams, purposeful work</div>
-                <div className="art-node art-node-two"><span>02 / Process</span>Clear workflows, careful handoffs</div>
-                <div className="art-node art-node-three"><span>03 / Progress</span>Measured against your goals</div>
-              </div>
+            <div className="global-hero-visual">
+              <img src="/images/global-team-hero.png" alt="A diverse global team working together with workforce and payroll dashboards" />
+              <div className="visual-badge"><span className="badge-dot" /> People, process, progress</div>
             </div>
           </div>
         </section>
 
-        <section className="proof-strip" aria-label="How JobReady works">
-          <div className="wrap proof-inner">
-            <span className="proof-intro">Designed around your operation</span>
-            <span className="proof-item"><i className="proof-dot" /> Dedicated onboarding</span>
-            <span className="proof-item"><i className="proof-dot" /> Clear service boundaries</span>
-            <span className="proof-item"><i className="proof-dot" /> Flexible delivery models</span>
-            <span className="proof-item"><i className="proof-dot" /> Human-led, tech-enabled</span>
+        <section className="proof-strip global-proof" aria-label="People operations support">
+          <div className="wrap global-proof-grid">
+            <div><strong>Hire</strong><span>Talent and recruitment support</span></div>
+            <div><strong>Manage</strong><span>Onboarding and workforce operations</span></div>
+            <div><strong>Pay</strong><span>Payroll coordination by scope</span></div>
+            <div><strong>Scale</strong><span>Processes built around your team</span></div>
           </div>
         </section>
 
