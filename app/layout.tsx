@@ -14,7 +14,6 @@ export const metadata: Metadata = {
   category: 'Business services',
   alternates: {
     canonical: '/',
-    languages: { 'x-default': '/', en: '/' },
   },
   openGraph: {
     type: 'website',

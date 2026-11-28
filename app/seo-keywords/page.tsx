@@ -8,6 +8,7 @@ import { industries } from "@/lib/jobready-industries"
 export const metadata: Metadata = {
   title: "B2B SEO Keyword Plan",
   description: "Explore JobReady's 100 supplied high-intent keyword estimates alongside additional sector keyword targets for technology, finance, retail, healthcare, travel, logistics, telecom and education.",
+  robots: { index: false, follow: true },
   alternates: { canonical: `${siteUrl}/seo-keywords` },
 }
 

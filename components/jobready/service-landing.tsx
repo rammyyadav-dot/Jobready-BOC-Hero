@@ -104,9 +104,7 @@ export function ServiceLanding({ page, marketCode }: { page: SeoPage; marketCode
               <span className="section-kicker">START WITH A CONVERSATION</span><h3>Let&apos;s talk through the work.</h3><p>Share the process, market and outcome you have in mind. We&apos;ll discuss scope, fit and a practical next step.</p>
               <a className="button-primary" href={`mailto:Hello@jobreadybpo.com?subject=${encodeURIComponent(`Enquiry: ${page.title}`)}`}>Email JobReady <ArrowUpRight size={14} aria-hidden="true" /></a>
               <div className="sidebar-stat"><strong>Service area</strong><br />{market?.name ?? "India & international engagements by scope"}</div>
-              <div className="sidebar-stat"><strong>Planning keyword</strong><br />{keyword?.keyword}</div>
               <div className="sidebar-stat"><strong>Want to explore another market?</strong><br /><Link href={`/markets/en-in/${page.slug}`}>India <ArrowRight size={11} aria-hidden="true" /></Link> &nbsp;·&nbsp; <Link href={`/markets/en-gb/${page.slug}`}>United Kingdom <ArrowRight size={11} aria-hidden="true" /></Link></div>
-              <p>Keyword metrics shown in the planning resource are estimates from the supplied brief, not live Google Ads data.</p>
             </aside>
           </div>
         </section>
