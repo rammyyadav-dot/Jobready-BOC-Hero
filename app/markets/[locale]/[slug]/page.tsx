@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const market = markets[locale as MarketCode]
   const canonical = `${siteUrl}/markets/${locale}/${slug}`
   return {
-    title: `${page.h1} | ${market.name} | JobReady`,
+    title: `${page.h1} | ${market.name}`,
     description: `${page.tagline} Explore ${getPillar(page.number)} for ${market.name} teams with JobReady Business Outsourcing.`,
     keywords: [page.h1, getPillar(page.number), market.name, "JobReady Business Outsourcing"],
     alternates: {

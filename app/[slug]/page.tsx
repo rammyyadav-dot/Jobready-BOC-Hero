@@ -13,8 +13,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const page = getPage(slug)
   if (!page) return {}
+  const pageTitle = page.title.replace(/\s*(?:\||–|-)\s*JobReady(?:\s+[A-Za-z]+)?\s*$/i, "").trim()
   return {
-    title: page.title,
+    title: pageTitle,
     description: `${page.tagline} JobReady Business Outsourcing scopes ${getPillar(page.number)} around your workflows and service requirements.`,
     keywords: [page.h1, page.title, getPillar(page.number), "JobReady Business Outsourcing"],
     alternates: {
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "en-GB": `${siteUrl}/markets/en-gb/${page.slug}`, 
       },
     },
-    openGraph: { type: "website", title: page.title, description: page.tagline, url: `${siteUrl}/${page.slug}` },
+    openGraph: { type: "website", title: pageTitle, description: page.tagline, url: `${siteUrl}/${page.slug}` },
   }
 }
 
