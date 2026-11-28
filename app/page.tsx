@@ -47,7 +47,7 @@ export default function HomePage() {
               <p className="hero-copy">JobReady Business Outsourcing brings people, process and practical technology together—so ambitious teams can deliver better service, strengthen their operations and grow with intention.</p>
               <div className="hero-actions">
                 <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Discuss%20a%20JobReady%20engagement">Plan your next move <ArrowRight size={16} aria-hidden="true" /></a>
-                <a className="button-secondary" href="tel:+919578750227">Speak with our team <ArrowUpRight size={15} aria-hidden="true" /></a>
+                <a className="button-secondary" href="tel:+919172712982">Speak with our team <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer">WhatsApp</a>
               </div>
               <p className="hero-note">B2B outsourcing · India-based delivery · International partnerships</p>
             </div>
@@ -135,7 +135,7 @@ export default function HomePage() {
         <section className="section section-paper">
           <div className="wrap cta-band">
             <div><h2>Let&apos;s map the work that will move you forward.</h2><p>Tell us about your team, customer journey or operating challenge. We&apos;ll start with a practical conversation about scope, fit and next steps.</p></div>
-            <div className="cta-actions"><a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=JobReady%20business%20enquiry">Hello@jobreadybpo.com <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="tel:+919578750227">+91 95787 50227</a></div>
+            <div className="cta-actions"><a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=JobReady%20business%20enquiry">Hello@jobreadybpo.com <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="tel:+919172712982">+91 91727 12982</a><a className="button-secondary" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
           </div>
         </section>
       </main>

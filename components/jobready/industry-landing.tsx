@@ -74,7 +74,7 @@ export function IndustryLanding({ industry, marketCode }: { industry: Industry; 
         <section className="page-hero"><div className="wrap page-hero-inner">
           <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><ChevronRight size={13} aria-hidden="true" /><Link href="/#industries">Industries</Link><ChevronRight size={13} aria-hidden="true" /><span>{market?.name ?? "Global"}</span></nav>
           <span className="eyebrow">{market?.eyebrow ?? industry.eyebrow}</span><h1>{industry.title}</h1><p className="lead">{industry.description}</p>
-          <div className="hero-actions"><a className="button-primary" href={`mailto:Hello@jobreadybpo.com?subject=${encodeURIComponent(`Industry enquiry: ${industry.name}`)}`}>{market?.cta ?? "Discuss your operations"} <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="tel:+919578750227">+91 95787 50227</a></div>
+          <div className="hero-actions"><a className="button-primary" href={`mailto:Hello@jobreadybpo.com?subject=${encodeURIComponent(`Industry enquiry: ${industry.name}`)}`}>{market?.cta ?? "Discuss your operations"} <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="tel:+919172712982">+91 91727 12982</a><a className="button-secondary" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
         </div></section>
         <section className="page-content"><div className="wrap page-content-grid">
           <article className="content-main">
