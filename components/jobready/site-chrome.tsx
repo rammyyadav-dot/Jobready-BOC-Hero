@@ -1,36 +1,6 @@
 import Link from "next/link"
-import { ArrowUpRight, ChevronDown, MoveUpRight } from "lucide-react"
-import { industries } from "@/lib/jobready-industries"
-
-export function SiteHeader() {
-  return (
-    <header className="site-header">
-      <div className="header-inner wrap">
-        <Link className="brand-lockup" href="/" aria-label="JobReady Business Outsourcing home">
-          <span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>
-          <span className="brand-copy"><strong>jobready</strong><small>BUSINESS OUTSOURCING</small></span>
-        </Link>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <Link href="/#services">Services</Link>
-          <Link href="/#industries">Industries</Link>
-          <Link href="/india-tourism-representation-office">India market entry</Link>
-        </nav>
-        <a className="header-cta" href="mailto:Hello@jobreadybpo.com?subject=JobReady%20service%20enquiry">
-          Talk to our team <ArrowUpRight size={15} aria-hidden="true" />
-        </a>
-        <details className="mobile-menu">
-          <summary aria-label="Open navigation"><span /><span /><span /></summary>
-          <nav aria-label="Mobile navigation">
-            <Link href="/#services">Services</Link>
-            <Link href="/#industries">Industries</Link>
-            <Link href="/india-tourism-representation-office">India market entry</Link>
-              {industries.map((industry) => <Link key={industry.slug} href={`/industries/${industry.slug}`}>{industry.name}</Link>)}
-          </nav>
-        </details>
-      </div>
-    </header>
-  )
-}
+import { MoveUpRight } from "lucide-react"
+import { SiteHeader } from "@/components/jobready/site-header"
 
 export function SiteFooter() {
   return (
