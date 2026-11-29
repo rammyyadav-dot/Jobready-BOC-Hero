@@ -24,26 +24,16 @@ const servicePillars = [
   { title: "Technology & managed support", text: "Platform administration, support desk operations and system integration services.", href: "/business-platform-support", icon: MonitorCog },
 ]
 
-const industryDetails = [
-  "Technology, startups & GCCs",
-  "Banking & financial services",
-  "Trade, retail & e-commerce",
-  "Healthcare & medical services",
-  "Tourism & hospitality",
-  "Transport, logistics & warehousing",
-  "Telecommunications & media",
-  "Education & professional services",
-]
 const industryIcons = [Cpu, Landmark, ShoppingBag, HeartPulse, Hotel, Truck, Radio, GraduationCap]
-const industrySummaries = [
-  "BPM, IT support, software operations and managed delivery.",
-  "Operational support designed around your controls and approvals.",
-  "Marketplace, order and customer experience operations.",
-  "Non-clinical patient, appointment and administrative support.",
-  "Dedicated teams for reservations, guest care and supplier coordination.",
-  "Shipment, warehouse and supply chain support workflows.",
-  "Subscriber care, service desk and content operations.",
-  "Learner services and professional practice administration.",
+const industryTaglines = [
+  "Scale support and product operations.",
+  "Strengthen controls and approvals.",
+  "Keep orders and customers moving.",
+  "Simplify non-clinical administration.",
+  "Keep reservations and guest care on track.",
+  "Coordinate shipments and handoffs.",
+  "Keep subscriber support responsive.",
+  "Streamline learner and client services.",
 ]
 
 export const metadata: Metadata = { alternates: { canonical: "/global", languages: regionalAlternates } }
@@ -120,23 +110,29 @@ export default function HomePage() {
 
         <GlobalMarketSection />
 
-        <section className="section section-paper" id="industries">
-          <div className="wrap">
-            <div className="section-heading">
-              <div><p className="section-kicker">INDUSTRIES WE SUPPORT</p><h2>Built for the service industries that keep business moving.</h2></div>
-              <p>JobReady scopes operational and administrative services to each client&apos;s sector, systems and responsibilities. Explore where a delivery partnership could fit.</p>
+        <section className="section section-paper scroll-mt-32" id="industries" aria-labelledby="industries-title">
+          <div className="wrap [font-family:'Plus_Jakarta_Sans_Variable',system-ui,sans-serif]">
+            <div className="mb-7 max-w-[36rem] sm:mb-9">
+              <p className="section-kicker">INDUSTRIES WE SUPPORT</p>
+              <h2 id="industries-title" className="text-3xl leading-tight font-extrabold tracking-tight text-[var(--jr-black)] sm:text-5xl">
+                Back-office teams that know your industry.
+              </h2>
             </div>
-            <div className="industry-grid">
+            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {industries.map((industry, index) => {
                 const Icon = industryIcons[index]
-                return <Link href={`/industries/${industry.slug}`} className="industry-card" key={industry.slug}>
-                  <span className="industry-number">{industry.number} / INDUSTRY</span>
-                  <h3>{industry.name}</h3><p>{industrySummaries[index]}</p>
-                  <span className="industry-arrow">View industry approach <ArrowRight size={14} aria-hidden="true" /></span>
-                  <Icon className="sr-only" aria-hidden="true" />
-                </Link>
+                return <li className="min-w-0" key={industry.slug}>
+                  <Link href={`/industries/${industry.slug}`} className="group flex h-full min-h-28 items-start gap-3 rounded-xl border border-[var(--jr-border)] bg-[var(--jr-white)] p-4 motion-safe:transition-colors hover:border-[var(--jr-blue)] focus-visible:border-[var(--jr-blue)]">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-[var(--jr-paper)] text-[var(--jr-blue)]" aria-hidden="true"><Icon size={18} /></span>
+                    <div className="min-w-0 flex-1">
+                      <h3 className="text-sm leading-snug font-extrabold text-[var(--jr-black)] group-hover:text-[var(--jr-blue)]">{industry.name}</h3>
+                      <p className="mt-1 text-xs leading-relaxed text-[var(--jr-muted)]">{industryTaglines[index]}</p>
+                    </div>
+                    <ArrowUpRight size={15} className="mt-0.5 shrink-0 text-[var(--jr-blue)]" aria-hidden="true" />
+                  </Link>
+                </li>
               })}
-            </div>
+            </ul>
           </div>
         </section>
 
