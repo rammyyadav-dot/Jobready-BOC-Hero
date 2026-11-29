@@ -21,7 +21,7 @@ const menus: { label: string; groups: NavGroup[] }[] = [
       { label: "Payroll Administration", href: "/payroll-administration-outsourcing-india" },
     ] },
     { title: "Explore", links: [
-      { label: "Service Directory", href: "/#service-directory" },
+      { label: "Service Directory", href: "/services" },
       { label: "India Market Entry", href: "/india-tourism-representation-office" },
     ] },
   ] },
@@ -45,7 +45,7 @@ const menus: { label: string; groups: NavGroup[] }[] = [
   { label: "Global Coverage", groups: [] },
   { label: "Resources", groups: [
     { title: "Explore", links: [
-      { label: "Browse services", href: "/#service-directory" },
+      { label: "Browse services", href: "/services" },
       { label: "Explore industries", href: "/#industries" },
     ] },
     { title: "Connect", links: [
@@ -189,7 +189,7 @@ export function SiteHeader() {
                 <div className={styles.panel}>
                   <div className={styles.panelIntro}>
                     <strong>{label}</strong>
-                    <Link href="/#service-directory" onClick={closeMenus}>Browse services <ArrowUpRight size={15} aria-hidden="true" /></Link>
+                    <Link href="/services" onClick={closeMenus}>Browse services <ArrowUpRight size={15} aria-hidden="true" /></Link>
                   </div>
                   <div className={styles.groups}>
                     {label === "Global Coverage" && <div><Coverage market={market} onNavigate={closeMenus} /><Link className={styles.trigger} href="/#global-coverage" onClick={closeMenus}>Explore coverage <ArrowUpRight size={16} aria-hidden="true" /></Link></div>}

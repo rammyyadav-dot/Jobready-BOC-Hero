@@ -1,9 +1,7 @@
 import type { Metadata } from "next"
 import { regionalAlternates } from "@/lib/jobready-regions"
-import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
-import { ServiceDirectory } from "@/components/jobready/service-directory"
 import { GlobalMarketSection } from "@/components/jobready/site-header"
 import { SiteShell } from "@/components/jobready/site-chrome"
 import { industries } from "@/lib/jobready-industries"
@@ -146,24 +144,6 @@ export default function HomePage() {
               <article className="value-item"><span className="value-num">02 / CONFIGURE</span><h3>Make the process work.</h3><p>Agree roles, access, measures, escalation paths and knowledge transfer before operational handover.</p></article>
               <article className="value-item"><span className="value-num">03 / IMPROVE</span><h3>Keep quality in view.</h3><p>Use agreed reporting and regular reviews to identify issues, refine workflows and support your goals.</p></article>
             </div>
-          </div>
-        </section>
-
-        <section className="section" id="service-directory">
-          <div className="wrap">
-            <div className="section-heading">
-              <div><p className="section-kicker">100 SERVICE LANDING PAGES</p><h2>Find the capability that fits.</h2></div>
-              <p>Browse the complete JobReady service catalogue by topic. Each page explains an area of support and links to related capabilities.</p>
-            </div>
-            <div className="related-grid">
-              {featuredServices.map(({ slug, title, outcome }) => (
-                <Link className="related-card" key={slug} href={`/${slug}`}>
-                  <h3>{title}</h3>
-                  <p>{outcome}</p>
-                </Link>
-              ))}
-            </div>
-            <ServiceDirectory />
           </div>
         </section>
 

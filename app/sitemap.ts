@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const serviceSlugs = new Set([...pages.map(({ slug }) => slug), ...featuredServices.map(({ slug }) => slug)])
   return [
     { url: `${siteUrl}/global` },
+    { url: `${siteUrl}/services` },
     { url: siteUrl + backOfficeDirectory },
     ...backOfficePages.map((page) => ({ url: siteUrl + backOfficePath(page) })),
     { url: `${siteUrl}${uaeAccountingBase}` },

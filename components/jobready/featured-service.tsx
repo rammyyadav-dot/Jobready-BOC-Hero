@@ -34,7 +34,7 @@ export function FeaturedService({ service }: { service: Service }) {
       <main>
         <section className="page-hero">
           <div className="wrap page-hero-inner">
-            <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link> / <Link href="/#service-directory">Services</Link></nav>
+            <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link> / <Link href="/services">Services</Link></nav>
             <p className="eyebrow">{service.audience}</p>
             <h1>{service.title}</h1>
             <p className="lead"><strong>{service.outcome}</strong></p>

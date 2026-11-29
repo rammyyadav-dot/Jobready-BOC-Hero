@@ -5,7 +5,7 @@ import { FooterNewsletter } from "@/components/jobready/footer-newsletter"
 
 const linkGroups = [
   { title: "Explore", links: [
-    ["Services", "/#services"], ["Industries", "/#industries"], ["Service Directory", "/#service-directory"],
+    ["Services", "/#services"], ["Industries", "/#industries"], ["Service Directory", "/services"],
     ["Global Back-Office Solutions", "/global/back-office"],
   ] },
   { title: "Markets", links: [
