@@ -67,6 +67,41 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="section" id="india-workforce" aria-labelledby="india-workforce-title">
+          <div className="wrap">
+            <div className="grid gap-8 rounded-3xl bg-[#F0F2FF] p-5 sm:p-9 lg:grid-cols-[1.2fr_1fr] lg:items-center lg:p-12" style={{ fontFamily: '"Plus Jakarta Sans Variable", system-ui, sans-serif' }}>
+              <div>
+                <h2 id="india-workforce-title" className="max-w-[19ch] text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+                  Hire, manage, pay, &amp; equip anyone <span className="text-[#1D36F4]">in India</span>
+                </h2>
+                <p className="mt-4 max-w-[54ch] leading-relaxed text-[#505565]">Set up your India team with recruitment, workforce administration and payroll coordination. Talk to us about the workspace and equipment your team needs.</p>
+                <Link className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#FFD746] px-5 py-3 font-bold text-[#0F0F0F] hover:bg-[#f5c926]" href="https://wa.me/919172712982?text=Hi%20JobReady%2C%20I%27d%20like%20to%20discuss%20setting%20up%20a%20team%20in%20India.">
+                  Plan your India team <ArrowUpRight size={17} aria-hidden="true" />
+                </Link>
+              </div>
+              <div className="rounded-2xl bg-white p-4 sm:p-6">
+                <h3 className="mb-3 text-lg font-bold">What do you need help with?</h3>
+                <ul className="grid gap-2">
+                  {[
+                    { label: "Hire in India", detail: "Recruitment and onboarding support", href: "/employer-of-record-india", icon: Users },
+                    { label: "Manage your team", detail: "Placement records, timesheets and approvals", href: "/staffing-back-office-outsourcing-india", icon: BriefcaseBusiness },
+                    { label: "Coordinate payroll", detail: "Payroll inputs, reconciliation and handoffs", href: "/payroll-administration-outsourcing-india", icon: Landmark },
+                    { label: "Plan workspace and equipment", detail: "Discuss your setup requirements", href: "mailto:Hello@jobreadybpo.com?subject=India%20team%20setup%20enquiry", icon: MonitorCog },
+                  ].map(({ label, detail, href, icon: Icon }) => (
+                    <li key={label}>
+                      <Link href={href} className="group flex min-h-14 items-center gap-3 rounded-xl border border-[#E6E8EF] p-3 hover:border-[#1D36F4] hover:bg-[#F6F7FF]">
+                        <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-[#EEF0FF] text-[#1D36F4]"><Icon size={19} aria-hidden="true" /></span>
+                        <span className="min-w-0 flex-1"><strong className="block text-sm">{label}</strong><span className="mt-1 block text-sm text-[#505565]">{detail}</span></span>
+                        <ArrowRight size={16} className="shrink-0 text-[#1D36F4]" aria-hidden="true" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="section" id="services">
           <div className="wrap">
             <div className="section-heading">
