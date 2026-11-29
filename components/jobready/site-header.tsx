@@ -112,6 +112,23 @@ function Coverage({ market, onNavigate }: { market: Market; onNavigate?: () => v
   </>
 }
 
+export function GlobalMarketSection() {
+  const market = useMarket()
+  return <section className="section" id="global-coverage" aria-labelledby="coverage-title">
+    <div className="wrap">
+      <div className={styles.marketSection}>
+        <h2 id="coverage-title">Global coverage, delivered from India</h2>
+        <Coverage market={market} />
+        <div className={styles.priceBlock} id="pricing">
+          <h3>Pricing in {market.currency}</h3>
+          <p>Request a quote based on the roles, hours and workflows you need.</p>
+          <a className={styles.demo} href={enquiry(`JobReady pricing enquiry — ${market.name} / ${market.currency}`)}>Request a {market.currency} quote <ArrowUpRight size={16} aria-hidden="true" /></a>
+        </div>
+      </div>
+    </div>
+  </section>
+}
+
 export function SiteHeader() {
   const market = useMarket()
   const header = useRef<HTMLElement>(null)
