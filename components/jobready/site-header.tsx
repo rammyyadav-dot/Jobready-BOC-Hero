@@ -4,19 +4,25 @@ import { useEffect, useRef } from "react"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { ArrowUpRight, ChevronDown, Globe2, Menu } from "lucide-react"
-import { featuredServices } from "@/lib/jobready-featured-services"
 import styles from "./site-header.module.css"
 
-type NavItem = { label: string; href: string; description?: string }
+type NavItem = { label: string; href: string }
 type NavGroup = { title: string; links: NavItem[] }
 
 const menus: { label: string; groups: NavGroup[] }[] = [
   { label: "Solutions", groups: [
-    { title: "Outsource operations", links: featuredServices.slice(0, 3).map(({ slug, title, outcome }) => ({ label: title, href: `/${slug}`, description: outcome })) },
-    { title: "Support your workforce", links: featuredServices.slice(3).map(({ slug, title, outcome }) => ({ label: title, href: `/${slug}`, description: outcome })) },
-    { title: "Find a service", links: [
-      { label: "Service directory", href: "/#service-directory", description: "Explore all JobReady capabilities." },
-      { label: "India market entry", href: "/india-tourism-representation-office", description: "Local support for travel and tourism brands." },
+    { title: "Operations", links: [
+      { label: "Back-Office Outsourcing", href: "/back-office-outsourcing-india" },
+      { label: "Travel BPO", href: "/travel-bpo-services-india" },
+      { label: "Hospitality Operations", href: "/hospitality-back-office-services" },
+    ] },
+    { title: "Workforce", links: [
+      { label: "Staffing Operations", href: "/staffing-back-office-outsourcing-india" },
+      { label: "Payroll Administration", href: "/payroll-administration-outsourcing-india" },
+    ] },
+    { title: "Explore", links: [
+      { label: "Service Directory", href: "/#service-directory" },
+      { label: "India Market Entry", href: "/india-tourism-representation-office" },
     ] },
   ] },
   { label: "Industries", groups: [
@@ -189,10 +195,9 @@ export function SiteHeader() {
                     {groups.map(({ title, links }) => (
                       <section className={styles.group} key={title}>
                         <h2>{title}</h2>
-                        <ul>{links.map(({ label: linkLabel, href, description }) => (
+                        <ul>{links.map(({ label: linkLabel, href }) => (
                           <li key={href}><Link href={href} onClick={closeMenus}>
                             <strong>{linkLabel}</strong>
-                            {description && <span>{description}</span>}
                           </Link></li>
                         ))}</ul>
                       </section>
