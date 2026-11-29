@@ -55,7 +55,7 @@ export function getKeyword(pageNumber: number) {
 
 export function getPillar(number: number) {
   if (number <= 25) return "Global payroll & workforce"
-  if (number <= 50) return "Travel & hospitality operations"
+  if (number <= 50) return "BPO & customer operations"
   if (number <= 75) return "Destination marketing & exhibitions"
   return "Talent, training & technology"
 }

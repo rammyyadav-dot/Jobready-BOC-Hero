@@ -136,7 +136,7 @@
     {
       "number": 20,
       "slug": "hospitality-global-payroll",
-      "title": "Global Payroll for International Hotel & Travel Chains | JobReady",
+      "title": "Global Payroll for Hotel Groups | JobReady",
       "h1": "Specialized Multi-Property Payroll for Global Hospitality Brands",
       "tagline": "Built for shift differentials, seasonal staff, and expat teams."
     },
@@ -177,10 +177,10 @@
     },
     {
       "number": 26,
-      "slug": "travel-bpo-services-india",
-      "title": "Travel BPO Services India | 24/7 Reservations & Back-Office",
-      "h1": "High-Precision Travel Process Outsourcing for Global Brands",
-      "tagline": "Review service workflows, resourcing and customer experience opportunities."
+      "slug": "bpo-services-india",
+      "title": "BPO Services in India | JobReady",
+      "h1": "Business Process Outsourcing for Global Companies",
+      "tagline": "Outsource customer support, order processing and operational workflows across industries."
     },
     {
       "number": 27,
@@ -205,8 +205,8 @@
     },
     {
       "number": 30,
-      "slug": "galileo-travelport-support",
-      "title": "Galileo & Travelport GDS Support Outsourcing | JobReady BPO",
+      "slug": "reservation-system-support",
+      "title": "Reservation System Support Outsourcing | JobReady BPO",
       "h1": "Round-the-Clock Galileo Booking & Fulfillment Specialists",
       "tagline": "Precision air, hotel, and car reservation management."
     },
@@ -227,8 +227,8 @@
     {
       "number": 33,
       "slug": "ota-customer-support-outsourcing",
-      "title": "OTA Customer Service Outsourcing | Omnichannel Travel Support",
-      "h1": "Omnichannel Voice, Chat & Email Support for Online Travel Agencies",
+      "title": "OTA Customer Service Outsourcing | Omnichannel Support",
+      "h1": "Omnichannel Voice, Chat & Email Support for Online Agencies",
       "tagline": "Turn post-booking disruptions into five-star brand loyalty."
     },
     {
@@ -240,30 +240,30 @@
     },
     {
       "number": 35,
-      "slug": "travel-finance-billing-reconciliation",
-      "title": "Travel Accounting, BSP Reconciliation & Billing BPO | JobReady",
-      "h1": "Eliminate Revenue Leakage with Precision Travel Finance Outsourcing",
+      "slug": "billing-and-reconciliation-support",
+      "title": "Billing and Reconciliation Support | JobReady",
+      "h1": "Match Billing Records and Resolve Exceptions",
       "tagline": "BSP/ARC reconciliation, vendor invoicing, and refund audits."
     },
     {
       "number": 36,
       "slug": "itinerary-planning-costing-desk",
       "title": "Outsourced Custom Itinerary Planning & Quote Desk | JobReady",
-      "h1": "Deliver Bespoke Travel Proposals 3x Faster with Dedicated Planners",
-      "tagline": "Coordinate individual and group travel quotations within agreed service windows."
+      "h1": "Deliver Bespoke Proposals 3x Faster with Dedicated Planners",
+      "tagline": "Coordinate individual and group quotations within agreed service windows."
     },
     {
       "number": 37,
-      "slug": "visa-travel-insurance-processing",
-      "title": "Visa Documentation & Travel Insurance Compliance BPO | JobReady",
+      "slug": "visa-and-insurance-document-support",
+      "title": "Visa Documentation & Insurance Compliance BPO | JobReady",
       "h1": "Zero-Rejection Visa Verification & Ancillary Document Processing",
-      "tagline": "Regulatory compliance checks for international outbound travelers."
+      "tagline": "Regulatory compliance checks for international outbound customers."
     },
     {
       "number": 38,
-      "slug": "multilingual-travel-call-center",
-      "title": "Multilingual Inbound & Outbound Travel Call Center | JobReady",
-      "h1": "Global Traveler Support Across Languages and Time Zones",
+      "slug": "multilingual-contact-center",
+      "title": "Multilingual Inbound & Outbound Call Center | JobReady",
+      "h1": "Global Customer Support Across Languages and Time Zones",
       "tagline": "Empathetic, GDS-trained agents representing your brand voice."
     },
     {
@@ -275,10 +275,10 @@
     },
     {
       "number": 40,
-      "slug": "corporate-travel-tmc-outsourcing",
-      "title": "Corporate Travel Management (TMC) Back-Office Support | JobReady",
-      "h1": "White-Label 24/7 Executive Travel Desk for Global TMCs",
-      "tagline": "Booking administration aligned with agreed travel policies, escalation steps and expense workflows."
+      "slug": "corporate-service-desk-outsourcing",
+      "title": "Corporate Service Desk Outsourcing | JobReady",
+      "h1": "Dedicated Service Desk for Business Operations",
+      "tagline": "Coordinate requests and route approvals through agreed escalation and expense workflows."
     },
     {
       "number": 41,
@@ -289,16 +289,16 @@
     },
     {
       "number": 42,
-      "slug": "travel-refunds-chargeback-management",
-      "title": "Travel Refund Processing & Chargeback Dispute BPO | JobReady",
+      "slug": "refunds-chargeback-management",
+      "title": "Refund Processing & Chargeback Dispute BPO | JobReady",
       "h1": "Protect Margins with Rapid Refund Calculation & Chargeback Defense",
       "tagline": "Transparent audit trails and supplier recovery workflows."
     },
     {
       "number": 43,
       "slug": "tour-operator-sales-lead-desk",
-      "title": "Outsourced Travel Lead Generation & Sales Conversion Desk | JobReady",
-      "h1": "Convert More Travel Inquiries into Confirmed Bookings",
+      "title": "Outsourced Lead Generation & Sales Conversion Desk | JobReady",
+      "h1": "Convert More Inquiries into Confirmed Bookings",
       "tagline": "Rapid response times and structured CRM follow-up sequences."
     },
     {
@@ -310,16 +310,16 @@
     },
     {
       "number": 45,
-      "slug": "travel-crm-data-management",
-      "title": "Travel Client Data Entry, CRM Hygiene & Analytics BPO | JobReady",
+      "slug": "crm-data-management",
+      "title": "Client Data Entry, CRM Hygiene & Analytics BPO | JobReady",
       "h1": "Turn Raw Booking Data into Actionable Commercial Intelligence",
       "tagline": "Clean passenger profiles, vendor databases, and trend reports."
     },
     {
       "number": 46,
-      "slug": "b2b-travel-portal-helpdesk",
-      "title": "B2B Travel Portal & Agent Helpdesk Outsourcing | JobReady",
-      "h1": "Dedicated Technical & Booking Support for Your Travel Agent Network",
+      "slug": "b2b-portal-helpdesk",
+      "title": "B2B Portal & Agent Helpdesk Outsourcing | JobReady",
+      "h1": "Dedicated Technical & Booking Support for Your Agent Network",
       "tagline": "Coordinate API issue triage, markup queries and wallet workflows."
     },
     {
@@ -331,22 +331,22 @@
     },
     {
       "number": 48,
-      "slug": "travel-quality-assurance-auditing",
-      "title": "Travel Booking QA & Regulatory Compliance Auditing | JobReady",
-      "h1": "Eliminate Costly Ticketing Mistakes Before Issuance",
+      "slug": "operations-quality-assurance",
+      "title": "Operations Quality Assurance Support | JobReady",
+      "h1": "Review Process Quality and Document Exceptions",
       "tagline": "Multi-point PNR, fare rule, and document compliance checks."
     },
     {
       "number": 49,
-      "slug": "seasonal-peak-travel-support",
-      "title": "On-Demand Seasonal Travel BPO Scaling | Peak Holiday Surge",
-      "h1": "Scale Your Travel Support Team Up or Down with Zero Friction",
+      "slug": "seasonal-peak-operations-support",
+      "title": "On-Demand Seasonal BPO Scaling | Peak Holiday Surge",
+      "h1": "Scale Your Support Team Up or Down with Zero Friction",
       "tagline": "Pre-trained GDS and hospitality agents ready for peak seasons."
     },
     {
       "number": 50,
-      "slug": "white-label-travel-concierge",
-      "title": "White-Label Luxury Travel Concierge Outsourcing | JobReady",
+      "slug": "white-label-concierge",
+      "title": "White-Label Luxury Concierge Outsourcing | JobReady",
       "h1": "24/7 High-Touch Concierge Services Under Your Brand Name",
       "tagline": "Dining, local guides, VIP transfers, and real-time trip care."
     },
@@ -355,7 +355,7 @@
       "slug": "india-tourism-representation-office",
       "title": "India Representation Office for Global Tourism Boards & Brands",
       "h1": "Your Dedicated Commercial & Marketing Headquarters in India",
-      "tagline": "Be everywhere in India’s travel market—from anywhere in the world."
+      "tagline": "Be everywhere in India’s market—from anywhere in the world."
     },
     {
       "number": 52,
@@ -380,22 +380,22 @@
     },
     {
       "number": 55,
-      "slug": "travel-exhibitions-management-india",
-      "title": "Travel Exhibition & Trade Show Management in India | JobReady",
-      "h1": "Command the Spotlight at India’s Premier Travel Trade Expos",
+      "slug": "exhibition-management-india",
+      "title": "Exhibition & Trade Show Management in India | JobReady",
+      "h1": "Command the Spotlight at India’s Premier Trade Expos",
       "tagline": "End-to-end pavilion design, exhibitor ops, and buyer meetings."
     },
     {
       "number": 56,
       "slug": "multi-city-tourism-roadshows-india",
-      "title": "Multi-City Travel Trade Roadshows & Sales Missions in India",
-      "h1": "Connect Face-to-Face with India’s Top Outbound Travel Buyers",
+      "title": "Multi-City Trade Roadshows & Sales Missions in India",
+      "h1": "Connect Face-to-Face with India’s Top Outbound Buyers",
       "tagline": "Curated roadshows across Mumbai, Delhi NCR, Bengaluru, and Tier-2 hubs."
     },
     {
       "number": 57,
       "slug": "fam-trip-management-india",
-      "title": "Travel Trade, Media & Influencer FAM Trip Management | JobReady",
+      "title": "Trade, Media & Influencer FAM Trip Management | JobReady",
       "h1": "Curated Familiarization Tours That Turn Indian Buyers into Advocates",
       "tagline": "Complete vetting, itinerary logistics, and post-FAM ROI tracking."
     },
@@ -423,20 +423,20 @@
     {
       "number": 61,
       "slug": "b2b-buyer-seller-meets-india",
-      "title": "B2B Travel Buyer-Seller Meets & Networking Events in India",
+      "title": "B2B Buyer-Seller Meets & Networking Events in India",
       "h1": "Pre-Scheduled, High-Intent Appointments with Qualified Indian Buyers",
       "tagline": "Structured B2B matchmaking engineered for immediate contracting."
     },
     {
       "number": 62,
       "slug": "tourism-pr-media-relations-india",
-      "title": "Tourism PR, Press Conferences & Travel Media Agency in India",
-      "h1": "Dominate Indian Travel Headlines and Luxury Lifestyle Media",
+      "title": "Tourism PR, Press Conferences & Media Agency in India",
+      "h1": "Dominate Indian Headlines and Luxury Lifestyle Media",
       "tagline": "Press missions, crisis communications, and editorial placements."
     },
     {
       "number": 63,
-      "slug": "luxury-travel-brand-representation",
+      "slug": "luxury-brand-representation",
       "title": "Luxury Hospitality & Boutique Resort Representation in India",
       "h1": "Connect Ultra-Luxury Properties with India’s HNI & Wedding Planners",
       "tagline": "Bespoke showcases, private dinners, and concierge partnerships."
@@ -458,15 +458,15 @@
     {
       "number": 66,
       "slug": "indian-outbound-market-entry-strategy",
-      "title": "India Travel Market Entry Strategy & Intelligence | JobReady",
+      "title": "India Market Entry Strategy & Intelligence | JobReady",
       "h1": "Data-Driven Market Entry Blueprints for Global Tourism Brands",
       "tagline": "Segment sizing, city prioritization, and channel partner mapping."
     },
     {
       "number": 67,
-      "slug": "travel-agent-training-certification-india",
-      "title": "Indian Travel Agent Training, Workshops & Certification | JobReady",
-      "h1": "Equip 10,000+ Indian Travel Agents to Sell Your Destination Confidently",
+      "slug": "agency-training-india",
+      "title": "Agency Training and Workshops in India | JobReady",
+      "h1": "Train Agency Teams on Your Products and Workflows",
       "tagline": "Interactive roadshow workshops and digital learning modules."
     },
     {
@@ -485,24 +485,24 @@
     },
     {
       "number": 70,
-      "slug": "travel-tech-india-representation",
-      "title": "Travel Technology & SaaS Sales Representation in India | JobReady",
-      "h1": "Scale Your Travel Tech Platform Across Indian Agencies & Hotels",
+      "slug": "technology-india-representation",
+      "title": "Technology & SaaS Sales Representation in India | JobReady",
+      "h1": "Scale Your Tech Platform Across Indian Agencies & Hotels",
       "tagline": "Local B2B sales team, demos, and trade show representation."
     },
     {
       "number": 71,
       "slug": "tourism-influencer-marketing-india",
-      "title": "Indian Travel Influencer Campaigns & Creator Collaborations",
-      "h1": "Authentic Storytelling from India’s Highest-Converting Travel Creators",
+      "title": "Indian Influencer Campaigns & Creator Collaborations",
+      "h1": "Authentic Storytelling from India’s Highest-Converting Creators",
       "tagline": "Vetted creator curation, destination shoots, and performance tracking."
     },
     {
       "number": 72,
       "slug": "state-tourism-board-marketing-india",
       "title": "State Tourism Promotion & Domestic Destination Marketing | JobReady",
-      "h1": "Showcase State Heritage, Eco-Tourism & Circuits to National Travelers",
-      "tagline": "Integrated digital campaigns, festivals, and travel mart pavilions."
+      "h1": "Showcase State Heritage, Eco-Tourism & Circuits to Domestic Audiences",
+      "tagline": "Integrated digital campaigns, festivals, and trade show pavilions."
     },
     {
       "number": 73,
@@ -513,16 +513,16 @@
     },
     {
       "number": 74,
-      "slug": "travel-trade-lead-generation-india",
-      "title": "Outsourced B2B Travel Sales & Lead Generation in India | JobReady",
+      "slug": "trade-lead-generation-india",
+      "title": "Outsourced B2B Sales & Lead Generation in India | JobReady",
       "h1": "Consistent Pipeline of Qualified Indian Tour Operator & MICE Leads",
       "tagline": "Dedicated account managers working your CRM daily."
     },
     {
       "number": 75,
-      "slug": "virtual-hybrid-travel-expos-india",
-      "title": "Hybrid & Digital Travel Trade Showcases in India | JobReady",
-      "h1": "Engage Indian Travel Buyers Year-Round Between Live Exhibitions",
+      "slug": "virtual-hybrid-expos-india",
+      "title": "Hybrid & Digital Trade Showcases in India | JobReady",
+      "h1": "Engage Indian Buyers Year-Round Between Live Exhibitions",
       "tagline": "Digital buyer-seller meets, webinars, and WhatsApp trade campaigns."
     },
     {
@@ -562,15 +562,15 @@
     },
     {
       "number": 81,
-      "slug": "travel-agency-staff-recruitment",
-      "title": "Travel Agency & DMC Recruitment Services | GDS-Certified Talent",
+      "slug": "agency-staff-recruitment",
+      "title": "Agency Staff Recruitment | JobReady",
       "h1": "Hire Pre-Vetted Amadeus, Sabre & Holiday Consultants Instantly",
-      "tagline": "Zero ramp-up time with domain-tested travel professionals."
+      "tagline": "Scope recruitment and screen candidates against the role requirements."
     },
     {
       "number": 82,
       "slug": "hospitality-executive-search",
-      "title": "Executive Search for Hotels, Resorts & Travel Leaders | JobReady",
+      "title": "Executive Search for Hotels, Resorts & Leaders | JobReady",
       "h1": "Confidential Leadership Hiring for General Managers & Commercial Heads",
       "tagline": "Deep industry network across Indian and international hospitality."
     },
@@ -591,7 +591,7 @@
     {
       "number": 85,
       "slug": "jobready-academy-tourism-training",
-      "title": "JobReady Academy | Travel, Tourism & Hospitality Training Programs",
+      "title": "JobReady Academy | TOURISM & HOSPITALITY Training Programs",
       "h1": "Bridge the Gap Between Classroom Education and Global Careers",
       "tagline": "Practical, role-focused training with placement pathways shaped around employer needs."
     },
@@ -599,20 +599,20 @@
       "number": 86,
       "slug": "gds-amadeus-sabre-certification-course",
       "title": "GDS Ticketing & Reservation Training Course (Amadeus & Sabre)",
-      "h1": "Master Live GDS Platforms and Launch Your Global Travel Career",
+      "h1": "Master Live GDS Platforms and Launch Your Global Operations Career",
       "tagline": "Hands-on PNR, fare calculation, and airline ticketing workshops."
     },
     {
       "number": 87,
       "slug": "hospitality-internship-programs-india",
       "title": "Paid Hospitality & Tourism Internship Programs | JobReady Academy",
-      "h1": "Real-World Hotel, Travel & BPO Internships for Aspiring Professionals",
+      "h1": "Real-World Hospitality & BPO Internships for Aspiring Professionals",
       "tagline": "Mentorship from active industry practitioners."
     },
     {
       "number": 88,
       "slug": "corporate-hospitality-upskilling",
-      "title": "Corporate Training & Upskilling for Hotels & Travel Teams",
+      "title": "Corporate Training & Upskilling for Hotels & Service Teams",
       "h1": "Elevate Guest Experience, GDS Speed & Sales Conversion Rates",
       "tagline": "Customized training modules delivered on-site or virtually."
     },
@@ -625,21 +625,21 @@
     },
     {
       "number": 90,
-      "slug": "jobready-tech-travel-platform-support",
-      "title": "JobReady Tech | Travel Booking System Administration & Integrations",
-      "h1": "Keep Your Travel Tech Stack Fast, Integrated & Bug-Free",
+      "slug": "business-platform-support",
+      "title": "Business Platform Support and Integrations | JobReady",
+      "h1": "Keep Your Business Platforms and Workflows Connected",
       "tagline": "Dedicated system admins, API maintenance, and platform updates."
     },
     {
       "number": 91,
-      "slug": "travel-booking-engine-maintenance",
-      "title": "Travel Booking Engine Maintenance & Technical Helpdesk | JobReady",
-      "h1": "24/7 Technical Administration for B2B & B2C Travel Portals",
+      "slug": "booking-engine-maintenance",
+      "title": "Booking Engine Maintenance & Technical Helpdesk | JobReady",
+      "h1": "24/7 Technical Administration for B2B & B2C Portals",
       "tagline": "Proactive uptime monitoring, supplier XML checks, and bug resolution."
     },
     {
       "number": 92,
-      "slug": "travel-data-api-integration-services",
+      "slug": "data-api-integration-services",
       "title": "GDS, Hotel & Payment API Integration Services | JobReady Tech",
       "h1": "Seamless Data Integrations Across Your Reservation Ecosystem",
       "tagline": "Unify booking engines, CRMs, and accounting platforms."
@@ -688,8 +688,8 @@
     },
     {
       "number": 99,
-      "slug": "integrated-marketing-services-travel",
-      "title": "Digital, SEO, WhatsApp & Performance Marketing for Travel Brands",
+      "slug": "integrated-marketing-services",
+      "title": "Digital, SEO, WhatsApp & Performance Marketing for Brands",
       "h1": "Full-Funnel Growth Marketing Engineered for Tourism & Hospitality",
       "tagline": "High-converting campaigns, graphic design, and marketing automation."
     },
@@ -697,7 +697,7 @@
       "number": 100,
       "slug": "partner-with-jobready-bpo",
       "title": "Strategic Partnerships, Franchises & Global Alliances | JobReady",
-      "h1": "Partner with JobReady to Scale Across Travel, Talent & Global Payroll",
+      "h1": "Partner with JobReady to Scale Across Talent & Global Payroll",
       "tagline": "Joint ventures, representation mandates, and enterprise BPO alliances."
     }
   ],
@@ -904,7 +904,7 @@
     },
     {
       "number": 26,
-      "keyword": "travel bpo services india",
+      "keyword": "BPO services India",
       "monthlySearches": 4400,
       "intent": "Commercial",
       "difficulty": 41,
@@ -912,7 +912,7 @@
     },
     {
       "number": 27,
-      "keyword": "travel agency outsourcing",
+      "keyword": "agency outsourcing",
       "monthlySearches": 3600,
       "intent": "Commercial",
       "difficulty": 38,
@@ -944,7 +944,7 @@
     },
     {
       "number": 31,
-      "keyword": "travel customer support outsourcing",
+      "keyword": "customer support outsourcing",
       "monthlySearches": 1900,
       "intent": "Commercial",
       "difficulty": 43,
@@ -952,7 +952,7 @@
     },
     {
       "number": 32,
-      "keyword": "24/7 travel helpdesk outsourcing",
+      "keyword": "24/7 helpdesk outsourcing",
       "monthlySearches": 1600,
       "intent": "Transactional",
       "difficulty": 34,
@@ -984,7 +984,7 @@
     },
     {
       "number": 36,
-      "keyword": "travel itinerary management outsourcing",
+      "keyword": "itinerary management outsourcing",
       "monthlySearches": 1000,
       "intent": "Commercial",
       "difficulty": 27,
@@ -1008,7 +1008,7 @@
     },
     {
       "number": 39,
-      "keyword": "travel billing and reconciliation bpo",
+      "keyword": "billing and reconciliation bpo",
       "monthlySearches": 880,
       "intent": "Commercial",
       "difficulty": 26,
@@ -1032,7 +1032,7 @@
     },
     {
       "number": 42,
-      "keyword": "multilingual travel call center india",
+      "keyword": "multilingual call center india",
       "monthlySearches": 590,
       "intent": "Commercial",
       "difficulty": 39,
@@ -1048,7 +1048,7 @@
     },
     {
       "number": 44,
-      "keyword": "travel refund and chargeback processing",
+      "keyword": "refund and chargeback processing",
       "monthlySearches": 480,
       "intent": "Transactional",
       "difficulty": 22,
@@ -1064,7 +1064,7 @@
     },
     {
       "number": 46,
-      "keyword": "travel booking engine technical support",
+      "keyword": "booking engine technical support",
       "monthlySearches": 390,
       "intent": "Commercial",
       "difficulty": 27,
@@ -1088,7 +1088,7 @@
     },
     {
       "number": 49,
-      "keyword": "corporate travel desk outsourcing",
+      "keyword": "corporate desk outsourcing",
       "monthlySearches": 320,
       "intent": "Transactional",
       "difficulty": 30,
@@ -1096,7 +1096,7 @@
     },
     {
       "number": 50,
-      "keyword": "travel data entry and crm management",
+      "keyword": "data entry and crm management",
       "monthlySearches": 260,
       "intent": "Commercial",
       "difficulty": 20,
@@ -1128,7 +1128,7 @@
     },
     {
       "number": 54,
-      "keyword": "international travel exhibitions india",
+      "keyword": "international exhibitions india",
       "monthlySearches": 2400,
       "intent": "Informational",
       "difficulty": 42,
@@ -1168,7 +1168,7 @@
     },
     {
       "number": 59,
-      "keyword": "travel trade roadshows india",
+      "keyword": "trade roadshows india",
       "monthlySearches": 1300,
       "intent": "Commercial",
       "difficulty": 27,
@@ -1176,7 +1176,7 @@
     },
     {
       "number": 60,
-      "keyword": "b2b travel buyer seller meet india",
+      "keyword": "b2b buyer seller meet india",
       "monthlySearches": 1000,
       "intent": "Transactional",
       "difficulty": 25,
@@ -1200,7 +1200,7 @@
     },
     {
       "number": 63,
-      "keyword": "travel trade marketing agency india",
+      "keyword": "trade marketing agency india",
       "monthlySearches": 720,
       "intent": "Commercial",
       "difficulty": 29,
@@ -1216,7 +1216,7 @@
     },
     {
       "number": 65,
-      "keyword": "outbound travel market entry india",
+      "keyword": "outbound market entry india",
       "monthlySearches": 590,
       "intent": "Commercial",
       "difficulty": 23,
@@ -1240,7 +1240,7 @@
     },
     {
       "number": 68,
-      "keyword": "travel exhibition booth management india",
+      "keyword": "exhibition booth management india",
       "monthlySearches": 480,
       "intent": "Transactional",
       "difficulty": 24,
@@ -1272,7 +1272,7 @@
     },
     {
       "number": 72,
-      "keyword": "b2b travel lead generation india",
+      "keyword": "b2b lead generation india",
       "monthlySearches": 320,
       "intent": "Commercial",
       "difficulty": 25,
@@ -1288,7 +1288,7 @@
     },
     {
       "number": 74,
-      "keyword": "travel influencer fam tour india",
+      "keyword": "influencer fam tour india",
       "monthlySearches": 260,
       "intent": "Commercial",
       "difficulty": 22,
@@ -1328,7 +1328,7 @@
     },
     {
       "number": 79,
-      "keyword": "travel and tourism courses with placement",
+      "keyword": "tourism courses with placement",
       "monthlySearches": 3600,
       "intent": "Commercial",
       "difficulty": 46,
@@ -1416,7 +1416,7 @@
     },
     {
       "number": 90,
-      "keyword": "travel agency staff recruitment india",
+      "keyword": "agency staff recruitment india",
       "monthlySearches": 720,
       "intent": "Commercial",
       "difficulty": 28,
@@ -1448,7 +1448,7 @@
     },
     {
       "number": 94,
-      "keyword": "travel technology system administration",
+      "keyword": "technology system administration",
       "monthlySearches": 480,
       "intent": "Commercial",
       "difficulty": 26,
@@ -1488,7 +1488,7 @@
     },
     {
       "number": 99,
-      "keyword": "travel crm & api integration services",
+      "keyword": "crm & api integration services",
       "monthlySearches": 260,
       "intent": "Commercial",
       "difficulty": 24,

@@ -13,7 +13,7 @@ const menus: { label: string; groups: NavGroup[] }[] = [
   { label: "Solutions", groups: [
     { title: "Operations", links: [
       { label: "Back-Office Outsourcing", href: "/back-office-outsourcing-india" },
-      { label: "Travel BPO", href: "/travel-bpo-services-india" },
+      { label: "BPO", href: "/bpo-services-india" },
       { label: "Hospitality Operations", href: "/hospitality-back-office-services" },
     ] },
     { title: "Workforce", links: [
@@ -28,7 +28,7 @@ const menus: { label: string; groups: NavGroup[] }[] = [
   { label: "Industries", groups: [
     { title: "By industry vertical", links: [
       { label: "Hospitality & Hotels", href: "/hospitality-back-office-services" },
-      { label: "DMCs & Tour Operators", href: "/travel-bpo-services-india" },
+      { label: "DMCs & Tour Operators", href: "/dmc-back-office-outsourcing" },
       { label: "UAE & GCC Enterprises", href: "/#global-coverage" },
       { label: "Real Estate & Facility Management", href: enquiry("Real estate and facility management") },
       { label: "Startups & SaaS", href: "/industries/technology-startups-gcc-outsourcing" },

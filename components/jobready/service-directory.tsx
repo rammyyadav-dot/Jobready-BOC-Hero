@@ -5,7 +5,7 @@ import Link from "next/link"
 import { ArrowRight, Search } from "lucide-react"
 import { getPillar, pages } from "@/lib/jobready-data"
 
-const pillars = ["All services", "Global payroll & workforce", "Travel & hospitality operations", "Destination marketing & exhibitions", "Talent, training & technology"]
+const pillars = ["All services", "Global payroll & workforce", "BPO & customer operations", "Destination marketing & exhibitions", "Talent, training & technology"]
 
 export function ServiceDirectory() {
   const [query, setQuery] = useState("")

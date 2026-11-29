@@ -325,15 +325,15 @@
   },
   {
     "id": 28,
-    "slug": "travel-industry-back-office-outsourcing-india",
-    "title": "Travel Industry Back Office Outsourcing India",
-    "audience": "Travel Agencies",
-    "keyword": "Travel Booking & Reconciliation India",
+    "slug": "supplier-operations-outsourcing-india",
+    "title": "Supplier Operations Outsourcing in India",
+    "audience": "Supplier Operations Teams",
+    "keyword": "Supplier Operations Outsourcing India",
     "area": "Global",
     "group": "International buyers",
-    "workflow": "Travel confirmations, vouchers and itinerary amendments",
-    "deliverable": "Departure-ready case file with supplier deadlines",
-    "pilot": "Test a supplier amendment that changes a voucher after initial confirmation."
+    "workflow": "Supplier confirmations, purchase records and service changes",
+    "deliverable": "Service case file with supplier deadlines and exception owners",
+    "pilot": "Test a supplier amendment that changes a confirmed service order."
   },
   {
     "id": 29,

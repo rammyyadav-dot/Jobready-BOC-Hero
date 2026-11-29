@@ -7,14 +7,14 @@ import { industries } from "@/lib/jobready-industries"
 
 export const metadata: Metadata = {
   title: "B2B SEO Keyword Plan",
-  description: "Explore JobReady's 100 supplied high-intent keyword estimates alongside additional sector keyword targets for technology, finance, retail, healthcare, travel, logistics, telecom and education.",
+  description: "Explore JobReady's 100 supplied high-intent keyword estimates alongside additional sector keyword targets for technology, finance, retail, healthcare, logistics, telecom and education.",
   robots: { index: false, follow: true },
   alternates: { canonical: `${siteUrl}/seo-keywords` },
 }
 
 const groups = [
   { name: "Global payroll, EOR & international workforce", range: [1, 25] },
-  { name: "Travel BPO, GDS & hospitality back office", range: [26, 50] },
+  { name: "Business process outsourcing and customer operations", range: [26, 50] },
   { name: "Destination marketing, exhibitions & representation", range: [51, 75] },
   { name: "Recruitment, training, technology & workspace", range: [76, 100] },
 ]

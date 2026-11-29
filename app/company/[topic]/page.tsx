@@ -7,7 +7,7 @@ const topics = {
   about: {
     title: "Why JobReady",
     sections: [
-      ["Back-office support built around your workflow", "JobReady supports travel, hospitality and other service businesses with dedicated operations, staffing administration and payroll coordination. Work is delivered from Bangalore, Delhi, Patna, India."],
+      ["Back-office support built around your workflow", "JobReady supports businesses across industries with dedicated operations, staffing administration and payroll coordination. Work is delivered from Bangalore, Delhi, Patna, India."],
       ["Know who owns each step", "Begin with a defined queue and a sample of the expected output. Agree which decisions stay with your team, how exceptions are escalated and what the pilot will measure."],
     ],
   },
@@ -17,7 +17,7 @@ const topics = {
   },
   careers: {
     title: "Careers",
-    sections: [["Introduce yourself", "Interested in travel operations, customer support, finance administration or back-office delivery? Email your area of interest, relevant experience and preferred work location. Ask the team about current openings."]],
+    sections: [["Introduce yourself", "Interested in business operations, customer support, finance administration or back-office delivery? Email your area of interest, relevant experience and preferred work location. Ask the team about current openings."]],
   },
   media: {
     title: "Press & Media",

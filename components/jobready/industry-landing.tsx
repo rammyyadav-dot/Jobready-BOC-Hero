@@ -5,36 +5,36 @@ import { industries, type Industry } from "@/lib/jobready-industries"
 import { markets, siteUrl, type MarketCode } from "@/lib/jobready-data"
 
 const supportingCapabilities: Record<string, string[]> = {
-  "technology-startups-gcc-outsourcing": ["jobready-tech-travel-platform-support", "travel-booking-engine-maintenance", "travel-data-api-integration-services", "global-payroll-for-tech-companies"],
+  "technology-startups-gcc-outsourcing": ["business-platform-support", "booking-engine-maintenance", "data-api-integration-services", "global-payroll-for-tech-companies"],
   "banking-financial-services-outsourcing": ["omnichannel-customer-support-bpo", "global-payroll-services", "payroll-reconciliation-reporting", "bpo-outsourcing-company-patna-bihar"],
-  "retail-ecommerce-outsourcing": ["omnichannel-customer-support-bpo", "travel-crm-data-management", "travel-refunds-chargeback-management", "b2b-sales-outsourcing-partner"],
+  "retail-ecommerce-outsourcing": ["omnichannel-customer-support-bpo", "crm-data-management", "refunds-chargeback-management", "b2b-sales-outsourcing-partner"],
   "healthcare-outsourcing-services": ["omnichannel-customer-support-bpo", "hospitality-recruitment-agency-india", "talent-acquisition-outsourcing-rpo", "workforce-planning-consultancy"],
-  "tourism-hospitality-outsourcing": ["travel-bpo-services-india", "hospitality-back-office-services", "india-tourism-representation-office", "hotel-representation-company-india"],
-  "transport-logistics-outsourcing": ["omnichannel-customer-support-bpo", "travel-crm-data-management", "workforce-planning-consultancy", "b2b-sales-outsourcing-partner"],
-  "telecommunications-media-outsourcing": ["omnichannel-customer-support-bpo", "bpo-outsourcing-company-patna-bihar", "b2b-sales-outsourcing-partner", "integrated-marketing-services-travel"],
+  "tourism-hospitality-outsourcing": ["bpo-services-india", "hospitality-back-office-services", "india-tourism-representation-office", "hotel-representation-company-india"],
+  "transport-logistics-outsourcing": ["omnichannel-customer-support-bpo", "crm-data-management", "workforce-planning-consultancy", "b2b-sales-outsourcing-partner"],
+  "telecommunications-media-outsourcing": ["omnichannel-customer-support-bpo", "bpo-outsourcing-company-patna-bihar", "b2b-sales-outsourcing-partner", "integrated-marketing-services"],
   "education-professional-services-outsourcing": ["hospitality-training-and-placement-academy", "hospitality-recruitment-agency-india", "omnichannel-customer-support-bpo", "global-payroll-services"],
 }
 
 const capabilityTitles: Record<string, string> = {
-  "jobready-tech-travel-platform-support": "Travel platform administration & support",
-  "travel-booking-engine-maintenance": "Booking engine maintenance",
-  "travel-data-api-integration-services": "Data and API integrations",
+  "business-platform-support": "platform administration & support",
+  "booking-engine-maintenance": "Booking engine maintenance",
+  "data-api-integration-services": "Data and API integrations",
   "global-payroll-for-tech-companies": "Workforce operations for technology teams",
   "omnichannel-customer-support-bpo": "Omnichannel customer support",
   "global-payroll-services": "Global payroll services",
   "payroll-reconciliation-reporting": "Payroll reconciliation and reporting",
   "bpo-outsourcing-company-patna-bihar": "Business process outsourcing",
-  "travel-crm-data-management": "CRM and data administration",
-  "travel-refunds-chargeback-management": "Refund process coordination",
+  "crm-data-management": "CRM and data administration",
+  "refunds-chargeback-management": "Refund process coordination",
   "b2b-sales-outsourcing-partner": "B2B sales and account support",
   "hospitality-recruitment-agency-india": "Talent acquisition and recruitment",
   "talent-acquisition-outsourcing-rpo": "Recruitment process outsourcing",
   "workforce-planning-consultancy": "Workforce planning support",
-  "travel-bpo-services-india": "Travel process outsourcing",
+  "bpo-services-india": "business process outsourcing",
   "hospitality-back-office-services": "Hospitality back-office operations",
   "india-tourism-representation-office": "India representation and market entry",
   "hotel-representation-company-india": "Hotel representation in India",
-  "integrated-marketing-services-travel": "Digital marketing operations",
+  "integrated-marketing-services": "Digital marketing operations",
   "hospitality-training-and-placement-academy": "Training and placement pathways",
 }
 

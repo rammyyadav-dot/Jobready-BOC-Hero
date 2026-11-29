@@ -5,21 +5,21 @@ import { SiteShell } from "@/components/jobready/site-chrome"
 
 const capabilityByPillar = {
   payroll: ["Scope roles, territories and hand-offs", "Map current systems and data inputs", "Document approvals and exception paths", "Plan onboarding, reporting and review cadence"],
-  travel: ["Map booking and fulfilment workflows", "Align platform access to approved roles", "Document customer and supplier hand-offs", "Set quality checks and escalation paths"],
+  operations: ["Map processing and fulfilment workflows", "Align platform access to approved roles", "Document customer and supplier hand-offs", "Set quality checks and escalation paths"],
   destination: ["Define target audiences and market goals", "Agree partner, event and outreach scope", "Plan sales, trade or campaign activities", "Review lead, engagement and follow-up measures"],
   talent: ["Clarify roles, volumes and qualification criteria", "Agree screening, documentation and selection steps", "Coordinate onboarding and stakeholder hand-offs", "Review workforce needs and programme outcomes"],
 }
 
 function groupFor(page: SeoPage): keyof typeof capabilityByPillar {
   if (page.number <= 25) return "payroll"
-  if (page.number <= 50) return "travel"
+  if (page.number <= 50) return "operations"
   if (page.number <= 75) return "destination"
   return "talent"
 }
 
 function introFor(page: SeoPage, keyword: string) {
   if (page.number <= 25) return `JobReady helps organisations assess ${keyword} as part of a wider people-operations model. We start by understanding where your team works, which processes are in scope and what your internal owners need to retain. The result is a clear, documented operating plan—not a one-size-fits-all promise.`
-  if (page.number <= 50) return `This ${keyword} capability is designed for travel and hospitality teams balancing service expectations, booking workflows and day-to-day exceptions. JobReady maps the work to your SOPs, tools and authorised access before recommending how a dedicated support team can contribute.`
+  if (page.number <= 50) return `This ${keyword} capability is designed for teams managing service expectations, recurring workflows and day-to-day exceptions. JobReady maps the work to your SOPs, tools and authorised access before recommending how a dedicated support team can contribute.`
   if (page.number <= 75) return `JobReady Exhibitions Business Centre works with tourism and hospitality organisations exploring representation, trade engagement and destination marketing in India. We align audience, activities, local partners and reporting expectations before an engagement begins.`
   return `JobReady brings a practical operations lens to ${keyword}. We work with employers and service organisations to define role requirements, workflow ownership and quality measures—then shape recruitment, training or technology support to the approved scope.`
 }

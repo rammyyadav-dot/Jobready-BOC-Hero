@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { regionalAlternates } from "@/lib/jobready-regions"
 import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
-import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
+import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
 import { ServiceDirectory } from "@/components/jobready/service-directory"
 import { GlobalMarketSection } from "@/components/jobready/site-header"
 import { SiteShell } from "@/components/jobready/site-chrome"
@@ -11,17 +11,17 @@ import { industries } from "@/lib/jobready-industries"
 const peoplePlatform = [
   { label: "Jobready Payroll", href: "/payroll-administration-outsourcing-india", icon: Landmark },
   { label: "Jobready HR", href: "/staffing-back-office-outsourcing-india", icon: Users },
-  { label: "Jobready IT", href: "/jobready-tech-travel-platform-support", icon: MonitorCog },
+  { label: "Jobready IT", href: "/business-platform-support", icon: MonitorCog },
   { label: "Jobready Service", href: "/back-office-outsourcing-india", icon: Handshake },
 ]
 
 const servicePillars = [
-  { title: "Business process outsourcing", text: "Flexible front- and back-office support, built around your workflows, quality checks and customer promises.", href: "/back-office-outsourcing-india", icon: Workflow },
-  { title: "Travel & hospitality operations", text: "Reservations, GDS/CRS workflows, guest communications and travel finance support.", href: "/travel-bpo-services-india", icon: Plane },
+  { title: "Business process outsourcing", text: "Flexible front- and back-office support, built around your workflows, quality checks and customer promises.", href: "/bpo-services-india", icon: Workflow },
+  { title: "Customer operations", text: "Customer support, order processing, supplier follow-ups and back-office administration.", href: "/omnichannel-customer-support-bpo", icon: Users },
   { title: "Global payroll & workforce", text: "Explore payroll, onboarding and workforce operations by market and engagement scope.", href: "/payroll-administration-outsourcing-india", icon: Users },
   { title: "Talent & contractual staffing", text: "Recruitment, workforce planning and hospitality talent programmes for growing teams.", href: "/hospitality-recruitment-agency-india", icon: BriefcaseBusiness },
-  { title: "Destination marketing & exhibitions", text: "India representation, travel-trade roadshows and destination growth programmes.", href: "/india-tourism-representation-office", icon: Building2 },
-  { title: "Technology & managed support", text: "Travel platform administration, support desk operations and system integration services.", href: "/jobready-tech-travel-platform-support", icon: MonitorCog },
+  { title: "Destination marketing & exhibitions", text: "India representation, trade roadshows and destination growth programmes.", href: "/india-tourism-representation-office", icon: Building2 },
+  { title: "Technology & managed support", text: "Platform administration, support desk operations and system integration services.", href: "/business-platform-support", icon: MonitorCog },
 ]
 
 const industryDetails = [
@@ -40,7 +40,7 @@ const industrySummaries = [
   "Operational support designed around your controls and approvals.",
   "Marketplace, order and customer experience operations.",
   "Non-clinical patient, appointment and administrative support.",
-  "Travel-trained teams across reservations, guest care and trade.",
+  "Dedicated teams for reservations, guest care and supplier coordination.",
   "Shipment, warehouse and supply chain support workflows.",
   "Subscriber care, service desk and content operations.",
   "Learner services and professional practice administration.",
@@ -57,7 +57,7 @@ export default function HomePage() {
             <div className="global-hero-copy">
               <span className="eyebrow">PEOPLE OPERATIONS WITHOUT BORDERS</span>
               <h1>Build your back-office team<br /><span>without borders.</span></h1>
-              <p className="hero-copy">Scale global operations with dedicated, compliance-ready teams across travel, payroll, and enterprise BPO - eliminating office setup costs, fixed overhead, and multi-country hiring friction.</p>
+              <p className="hero-copy">Scale global operations with dedicated teams for customer operations, payroll administration and business process outsourcing. Define the work, approvals and reporting before you launch.</p>
               <div className="hero-actions">
                 <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Book%20a%20JobReady%20demo">Get a demo <ArrowRight size={16} aria-hidden="true" /></a>
                 <a className="button-secondary" href="tel:+919172712982">Speak to sales <ArrowUpRight size={15} aria-hidden="true" /></a>

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     default: 'JobReady Business Outsourcing | Operations that move business forward',
     template: '%s | JobReady Business Outsourcing',
   },
-  description: 'JobReady Business Outsourcing supports startups and service industries with business process outsourcing, customer operations, travel and hospitality services, workforce support, technology operations and India market representation.',
+  description: 'JobReady Business Outsourcing supports startups and service industries with business process outsourcing, customer operations, back-office services, workforce support, technology operations and India market representation.',
   applicationName: 'JobReady Business Outsourcing',
   category: 'Business services',
   alternates: {
