@@ -3,6 +3,7 @@
 import { useEffect, useRef, useSyncExternalStore } from "react"
 import Link from "next/link"
 import { ArrowUpRight, ChevronDown, Globe2, Menu } from "lucide-react"
+import { countryHubs } from "@/lib/jobready-country-hubs"
 import { featuredServices } from "@/lib/jobready-featured-services"
 import styles from "./site-header.module.css"
 
@@ -118,7 +119,7 @@ function MarketSelect({ market }: { market: Market }) {
   </label>
 }
 
-function Coverage({ market }: { market: Market }) {
+function Coverage({ market, onNavigate }: { market: Market; onNavigate?: () => void }) {
   return <>
     <div className={styles.marketChoices} aria-label="Coverage markets">
       {markets.map((option) => <button type="button" key={option.name} aria-pressed={market === option} onClick={() => selectMarket(option)}>{option.name}</button>)}
@@ -129,6 +130,13 @@ function Coverage({ market }: { market: Market }) {
       <p>{market.detail}</p>
       <p><strong>India delivery centres:</strong> Patna &amp; Samastipur</p>
       <small>Local filing and sign-off responsibilities are agreed with your authorised advisers.</small>
+      <ul className={styles.marketChoices} aria-label="Market pages">
+        {countryHubs.map(({ name, slug }) => <li key={slug}><Link href={`/markets/${slug}`} onClick={() => {
+          const selected = markets.find((option) => option.name === name)
+          if (selected) selectMarket(selected)
+          onNavigate?.()
+        }}>{name} services <ArrowUpRight size={14} aria-hidden="true" /></Link></li>)}
+      </ul>
     </div>
   </>
 }
@@ -206,7 +214,7 @@ export function SiteHeader() {
                     <Link href="/#service-directory" onClick={closeMenus}>Browse services <ArrowUpRight size={15} aria-hidden="true" /></Link>
                   </div>
                   <div className={styles.groups}>
-                    {label === "Global Coverage" && <div><Coverage market={market} /><Link className={styles.trigger} href="/#global-coverage" onClick={closeMenus}>Explore coverage <ArrowUpRight size={16} aria-hidden="true" /></Link></div>}
+                    {label === "Global Coverage" && <div><Coverage market={market} onNavigate={closeMenus} /><Link className={styles.trigger} href="/#global-coverage" onClick={closeMenus}>Explore coverage <ArrowUpRight size={16} aria-hidden="true" /></Link></div>}
                     {groups.map(({ title, links }) => (
                       <section className={styles.group} key={title}>
                         <h2>{title}</h2>
