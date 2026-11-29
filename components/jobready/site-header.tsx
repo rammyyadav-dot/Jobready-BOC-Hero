@@ -131,6 +131,7 @@ function Coverage({ market, onNavigate }: { market: Market; onNavigate?: () => v
       <p><strong>India delivery centres:</strong> Patna &amp; Samastipur</p>
       <small>Local filing and sign-off responsibilities are agreed with your authorised advisers.</small>
       <ul className={styles.marketChoices} aria-label="Market pages">
+        <li><Link href="/markets/uae/accounting" onClick={onNavigate}>UAE accounting services <ArrowUpRight size={14} aria-hidden="true" /></Link></li>
         {countryHubs.map(({ name, slug }) => <li key={slug}><Link href={`/markets/${slug}`} onClick={() => {
           const selected = markets.find((option) => option.name === name)
           if (selected) selectMarket(selected)
