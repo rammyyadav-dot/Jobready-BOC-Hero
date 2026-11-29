@@ -65,7 +65,7 @@ export function CountryHub({ hub }: { hub: Hub }) {
             </article>
             <aside className="sidebar-card" aria-label="Delivery and other markets">
               <h2>Delivery from India</h2>
-              <p>Patna and Samastipur delivery centres support agreed working hours, workflows and escalation paths.</p>
+              <p>Our delivery teams in Bangalore, Delhi, Patna, India support agreed working hours, workflows and escalation paths.</p>
               {hub.slug === "uae" && <Link className="button-secondary" href="/markets/uae/accounting">Explore UAE accounting services</Link>}
               <h2>Explore other markets</h2>
               <ul className="faq-list">

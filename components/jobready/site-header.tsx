@@ -52,7 +52,7 @@ const menus: { label: string; groups: NavGroup[] }[] = [
 const markets = [
   { slug: "global", name: "Global", region: "EN", currency: "USD", scope: "Cross-border operations", detail: "Coordinate recruitment, workforce administration and back-office workflows with an India-based delivery team." },
   { slug: "uae", name: "UAE", region: "Dubai", currency: "AED", scope: "UAE FTA workflow support", detail: "Scope finance administration, reporting inputs and approvals with your appointed UAE advisers." },
-  { slug: "india", name: "India", region: "Patna", currency: "INR", scope: "India delivery & payroll coordination", detail: "Plan hiring, onboarding and payroll handoffs with delivery coverage in Patna and Samastipur." },
+  { slug: "india", name: "India", region: "Patna", currency: "INR", scope: "India delivery & payroll coordination", detail: "Plan hiring, onboarding and payroll handoffs with delivery teams in Bangalore, Delhi, Patna, India." },
   { slug: "saudi-arabia", name: "Saudi Arabia", region: "KSA", currency: "SAR", scope: "ZATCA workflow support", detail: "Scope invoicing-data preparation and handoffs to your Saudi finance or tax team." },
   { slug: "uk-europe", name: "UK & Europe", region: "", currency: "GBP", scope: "UK & European client operations", detail: "Agree delivery hours, data handling and escalation paths with your local operations team." },
   { slug: "usa", name: "USA", region: "", currency: "USD", scope: "US client operations", detail: "Define time-zone coverage, approval ownership and the back-office workflows to hand over." },
@@ -102,7 +102,7 @@ function Coverage({ market, onNavigate }: { market: Market; onNavigate?: () => v
       <span className={styles.badge}>{market.scope}</span>
       <span className={styles.badge}>Quote currency: {market.currency}</span>
       <p>{market.detail}</p>
-      <p><strong>India delivery centres:</strong> Patna &amp; Samastipur</p>
+      <p><strong>India delivery centres:</strong> Bangalore, Delhi, Patna, India</p>
       <small>Local filing and sign-off responsibilities are agreed with your authorised advisers.</small>
       <ul className={styles.marketChoices} aria-label="Market pages">
         <li><Link href="/markets/uae/accounting" onClick={onNavigate}>UAE accounting services <ArrowUpRight size={14} aria-hidden="true" /></Link></li>

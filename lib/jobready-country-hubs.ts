@@ -19,7 +19,7 @@ export const countryHubs = [
     title: "India Business Process Outsourcing Services",
     headline: "Build and run your India operations team",
     description: "Set up dedicated back-office, staffing administration and payroll coordination with JobReady’s India delivery team.",
-    intro: "For startups and service businesses building an India team, the first challenge is deciding what to hand over. JobReady supports recurring work from Patna and Samastipur, with named process owners and approval checkpoints.",
+    intro: "For startups and service businesses building an India team, the first challenge is deciding what to hand over. JobReady supports recurring work through its teams in Bangalore, Delhi, Patna, India, with named process owners and approval checkpoints.",
     services: [
       ["Dedicated back-office support", "Give CRM upkeep, documentation and recurring reporting a named owner.", "/back-office-outsourcing-india"],
       ["Staffing administration", "Track placement records, onboarding checkpoints and timesheet exceptions.", "/staffing-back-office-outsourcing-india"],
