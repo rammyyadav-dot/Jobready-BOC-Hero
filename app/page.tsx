@@ -1,3 +1,5 @@
+import type { Metadata } from "next"
+import { regionalAlternates } from "@/lib/jobready-regions"
 import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
@@ -43,6 +45,8 @@ const industrySummaries = [
   "Subscriber care, service desk and content operations.",
   "Learner services and professional practice administration.",
 ]
+
+export const metadata: Metadata = { alternates: { canonical: "/global", languages: regionalAlternates } }
 
 export default function HomePage() {
   return (

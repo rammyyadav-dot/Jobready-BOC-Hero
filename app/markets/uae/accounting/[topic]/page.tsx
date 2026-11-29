@@ -42,7 +42,7 @@ export default async function AccountingTopic({ params }: Props) {
   const legacyEsr = page.slug === "legacy-uae-economic-substance-records"
   const crumbs = [
     ["Home", siteUrl],
-    ["UAE", `${siteUrl}/markets/uae`],
+    ["UAE", `${siteUrl}/uae`],
     ["Accounting", `${siteUrl}${uaeAccountingBase}`],
     [page.title, `${siteUrl}${uaeAccountingBase}/${page.slug}`],
   ]
@@ -53,7 +53,7 @@ export default async function AccountingTopic({ params }: Props) {
 
   return <SiteShell><main>
     <section className="page-hero"><div className="wrap page-hero-inner">
-      <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/markets/uae">UAE</Link><Link href={uaeAccountingBase}>Accounting</Link><span aria-current="page">{page.title}</span></nav>
+      <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/uae">UAE</Link><Link href={uaeAccountingBase}>Accounting</Link><span aria-current="page">{page.title}</span></nav>
       <p className="eyebrow">{page.location} · {page.group}</p>
       <h1>{page.title}</h1>
       <p className="lead">{page.workflow}.</p>

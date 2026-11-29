@@ -1,3 +1,5 @@
+import { CountryHub, countryMetadata } from "@/components/jobready/country-hub"
+import { countryHubs } from "@/lib/jobready-country-hubs"
 import { FeaturedService, featuredMetadata } from "@/components/jobready/featured-service"
 import { featuredServices, getFeaturedService } from "@/lib/jobready-featured-services"
 import type { Metadata } from "next"
@@ -10,12 +12,14 @@ type Props = { params: Promise<{ slug: string }> }
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  const slugs = new Set([...pages.map(({ slug }) => slug), ...featuredServices.map(({ slug }) => slug)])
+  const slugs = new Set([...pages.map(({ slug }) => slug), ...featuredServices.map(({ slug }) => slug), ...countryHubs.map(({ slug }) => slug)])
   return Array.from(slugs, (slug) => ({ slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
+  const hub = countryHubs.find((item) => item.slug === slug)
+  if (hub) return countryMetadata(hub)
   const featured = getFeaturedService(slug)
   if (featured) return featuredMetadata(featured)
   const page = getPage(slug)
@@ -34,6 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ServicePage({ params }: Props) {
   const { slug } = await params
+  const hub = countryHubs.find((item) => item.slug === slug)
+  if (hub) return <CountryHub hub={hub} />
   const featured = getFeaturedService(slug)
   if (featured) return <FeaturedService service={featured} />
   const page = getPage(slug)

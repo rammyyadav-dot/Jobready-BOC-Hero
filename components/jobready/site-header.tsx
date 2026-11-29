@@ -1,9 +1,9 @@
 "use client"
 
-import { useEffect, useRef, useSyncExternalStore } from "react"
+import { useEffect, useRef } from "react"
 import Link from "next/link"
+import { usePathname, useRouter } from "next/navigation"
 import { ArrowUpRight, ChevronDown, Globe2, Menu } from "lucide-react"
-import { countryHubs } from "@/lib/jobready-country-hubs"
 import { featuredServices } from "@/lib/jobready-featured-services"
 import styles from "./site-header.module.css"
 
@@ -50,69 +50,43 @@ const menus: { label: string; groups: NavGroup[] }[] = [
 ]
 
 const markets = [
-  { name: "Global", region: "EN", currency: "USD", scope: "Cross-border operations", detail: "Coordinate recruitment, workforce administration and back-office workflows with an India-based delivery team." },
-  { name: "UAE", region: "Dubai", currency: "AED", scope: "UAE FTA workflow support", detail: "Scope finance administration, reporting inputs and approvals with your appointed UAE advisers." },
-  { name: "India", region: "Patna", currency: "INR", scope: "India delivery & payroll coordination", detail: "Plan hiring, onboarding and payroll handoffs with delivery coverage in Patna and Samastipur." },
-  { name: "Saudi Arabia", region: "KSA", currency: "SAR", scope: "ZATCA workflow support", detail: "Scope invoicing-data preparation and handoffs to your Saudi finance or tax team." },
-  { name: "UK & Europe", region: "", currency: "GBP", scope: "UK & European client operations", detail: "Agree delivery hours, data handling and escalation paths with your local operations team." },
-  { name: "USA", region: "", currency: "USD", scope: "US client operations", detail: "Define time-zone coverage, approval ownership and the back-office workflows to hand over." },
-  { name: "Singapore", region: "", currency: "SGD", scope: "Singapore client operations", detail: "Plan regional reporting and operational handoffs with your Singapore team." },
+  { slug: "global", name: "Global", region: "EN", currency: "USD", scope: "Cross-border operations", detail: "Coordinate recruitment, workforce administration and back-office workflows with an India-based delivery team." },
+  { slug: "uae", name: "UAE", region: "Dubai", currency: "AED", scope: "UAE FTA workflow support", detail: "Scope finance administration, reporting inputs and approvals with your appointed UAE advisers." },
+  { slug: "india", name: "India", region: "Patna", currency: "INR", scope: "India delivery & payroll coordination", detail: "Plan hiring, onboarding and payroll handoffs with delivery coverage in Patna and Samastipur." },
+  { slug: "saudi-arabia", name: "Saudi Arabia", region: "KSA", currency: "SAR", scope: "ZATCA workflow support", detail: "Scope invoicing-data preparation and handoffs to your Saudi finance or tax team." },
+  { slug: "uk-europe", name: "UK & Europe", region: "", currency: "GBP", scope: "UK & European client operations", detail: "Agree delivery hours, data handling and escalation paths with your local operations team." },
+  { slug: "usa", name: "USA", region: "", currency: "USD", scope: "US client operations", detail: "Define time-zone coverage, approval ownership and the back-office workflows to hand over." },
+  { slug: "singapore", name: "Singapore", region: "", currency: "SGD", scope: "Singapore client operations", detail: "Plan regional reporting and operational handoffs with your Singapore team." },
 ] as const
 
 type Market = (typeof markets)[number]
-const marketKey = "jobready-market"
-const marketEvent = "jobready-market-change"
 
 function enquiry(subject: string) {
   return `mailto:Hello@jobreadybpo.com?subject=${encodeURIComponent(subject)}`
 }
 
-function currentMarket(): Market {
-  try {
-    return markets.find(({ name }) => name === localStorage.getItem(marketKey)) ?? markets[0]
-  } catch {
-    return markets[0]
-  }
-}
-
-let sessionMarket: Market | undefined
-
-function subscribeMarket(callback: () => void) {
-  function onStorage(event: StorageEvent) {
-    if (event.key === marketKey || event.key === null) {
-      sessionMarket = undefined
-      callback()
-    }
-  }
-  window.addEventListener("storage", onStorage)
-  window.addEventListener(marketEvent, callback)
-  return () => {
-    window.removeEventListener("storage", onStorage)
-    window.removeEventListener(marketEvent, callback)
-  }
-}
-
-function selectMarket(market: Market) {
-  sessionMarket = market
-  try { localStorage.setItem(marketKey, market.name) } catch { /* Keep the selection in memory. */ }
-  window.dispatchEvent(new Event(marketEvent))
-}
-
-function useMarket() {
-  return useSyncExternalStore(subscribeMarket, () => sessionMarket ?? currentMarket(), () => markets[0])
+function useMarket(): Market {
+  const segments = usePathname().split("/")
+  const slug = segments[1] === "markets" ? segments[2] : segments[1]
+  const region = slug === "en-in" ? "india" : slug === "en-gb" ? "uk-europe" : slug
+  return markets.find((market) => market.slug === region) ?? markets[0]
 }
 
 function marketLabel(market: Market) {
   return market.region ? `${market.name} (${market.region} / ${market.currency})` : `${market.name} (${market.currency})`
 }
 
-function MarketSelect({ market }: { market: Market }) {
+function MarketSelect({ market, onNavigate }: { market: Market; onNavigate: () => void }) {
+  const router = useRouter()
   return <label className={styles.marketSelect}>
     <Globe2 size={17} aria-hidden="true" />
     <span className="sr-only">Country and pricing currency</span>
     <select value={market.name} onChange={(event) => {
       const selected = markets.find(({ name }) => name === event.target.value)
-      if (selected) selectMarket(selected)
+      if (selected) {
+        onNavigate()
+        router.push(`/${selected.slug}`)
+      }
     }}>
       {markets.map((option) => <option key={option.name} value={option.name}>{marketLabel(option)}</option>)}
     </select>
@@ -121,9 +95,9 @@ function MarketSelect({ market }: { market: Market }) {
 
 function Coverage({ market, onNavigate }: { market: Market; onNavigate?: () => void }) {
   return <>
-    <div className={styles.marketChoices} aria-label="Coverage markets">
-      {markets.map((option) => <button type="button" key={option.name} aria-pressed={market === option} onClick={() => selectMarket(option)}>{option.name}</button>)}
-    </div>
+    <nav className={styles.marketChoices} aria-label="Coverage markets">
+      {markets.map((option) => <Link key={option.slug} href={`/${option.slug}`} aria-current={market === option ? "page" : undefined} onClick={onNavigate}>{option.name}</Link>)}
+    </nav>
     <div className={styles.coverageDetails} aria-live="polite">
       <span className={styles.badge}>{market.scope}</span>
       <span className={styles.badge}>Quote currency: {market.currency}</span>
@@ -132,11 +106,7 @@ function Coverage({ market, onNavigate }: { market: Market; onNavigate?: () => v
       <small>Local filing and sign-off responsibilities are agreed with your authorised advisers.</small>
       <ul className={styles.marketChoices} aria-label="Market pages">
         <li><Link href="/markets/uae/accounting" onClick={onNavigate}>UAE accounting services <ArrowUpRight size={14} aria-hidden="true" /></Link></li>
-        {countryHubs.map(({ name, slug }) => <li key={slug}><Link href={`/markets/${slug}`} onClick={() => {
-          const selected = markets.find((option) => option.name === name)
-          if (selected) selectMarket(selected)
-          onNavigate?.()
-        }}>{name} services <ArrowUpRight size={14} aria-hidden="true" /></Link></li>)}
+
       </ul>
     </div>
   </>
@@ -231,11 +201,11 @@ export function SiteHeader() {
                 </div>
               </details>
             ))}
-            <Link className={styles.trigger} href="/#pricing" onClick={closeMenus}>Pricing</Link>
+            <Link className={styles.trigger} href={market.slug === "global" ? "/global#pricing" : `/${market.slug}#regional-quote`} onClick={closeMenus}>Pricing</Link>
           </nav>
         </details>
         <div className={styles.actions}>
-          <MarketSelect market={market} />
+          <MarketSelect market={market} onNavigate={closeMenus} />
           <details className={styles.account}>
             <summary className={styles.login}>Log in</summary>
             <div className={styles.accountPanel}><p>Need access to your JobReady account?</p><a href={enquiry("JobReady client portal access")}>Request access <ArrowUpRight size={14} aria-hidden="true" /></a></div>

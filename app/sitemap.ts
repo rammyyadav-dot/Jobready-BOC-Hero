@@ -8,10 +8,10 @@ import { pages, siteUrl } from "@/lib/jobready-data"
 export default function sitemap(): MetadataRoute.Sitemap {
   const serviceSlugs = new Set([...pages.map(({ slug }) => slug), ...featuredServices.map(({ slug }) => slug)])
   return [
-    { url: siteUrl },
+    { url: `${siteUrl}/global` },
     { url: `${siteUrl}${uaeAccountingBase}` },
     ...uaeAccountingPages.map(({ slug }) => ({ url: `${siteUrl}${uaeAccountingBase}/${slug}` })),
-    ...countryHubs.map(({ slug }) => ({ url: `${siteUrl}/markets/${slug}` })),
+    ...countryHubs.map(({ slug }) => ({ url: `${siteUrl}/${slug}` })),
     ...Array.from(serviceSlugs, (slug) => ({ url: `${siteUrl}/${slug}` })),
     ...industries.map(({ slug }) => ({ url: `${siteUrl}/industries/${slug}` })),
   ]

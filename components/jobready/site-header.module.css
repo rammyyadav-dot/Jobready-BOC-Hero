@@ -96,8 +96,8 @@
 .accountPanel { position: absolute; right: 0; top: calc(100% + .5rem); z-index: 2; width: min(230px, 80vw); padding: 1rem; border-radius: .75rem; border: 1px solid var(--jr-border); background: white; box-shadow: 0 12px 32px #10204a29; font-size: .85rem; }
 .accountPanel a { display: inline-flex; align-items: center; gap: .3rem; margin-top: .5rem; color: var(--jr-blue); font-weight: 750; }
 .marketChoices { display: flex; flex-wrap: wrap; gap: .5rem; padding-block: .5rem; }
-.marketChoices button { min-height: 44px; border: 1px solid var(--jr-border); border-radius: .65rem; padding: .4rem .75rem; cursor: pointer; font-weight: 750; background: white; }
-.marketChoices button[aria-pressed="true"] { background: var(--jr-blue); color: white; border-color: var(--jr-blue); }
+.marketChoices > a { display: inline-flex; align-items: center; min-height: 44px; border: 1px solid var(--jr-border); border-radius: .65rem; padding: .4rem .75rem; cursor: pointer; font-weight: 750; background: white; }
+.marketChoices > a[aria-current="page"] { background: var(--jr-blue); color: white; border-color: var(--jr-blue); }
 .coverageDetails { display: block; padding: .85rem 0; line-height: 1.6; }
 .coverageDetails p { margin-top: .55rem; }
 .badge { display: inline-block; margin: 0 .5rem .4rem 0; padding: .15rem .55rem; border-radius: 999px; background: #edf0ff; color: #1428c5; font-size: .78rem; font-weight: 750; }
@@ -115,5 +115,5 @@
 }
 
 ul.marketChoices { list-style: none; margin: .6rem 0 0; padding-inline: 0; }
-.marketChoices a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; padding: .25rem .55rem; color: var(--jr-blue); font-size: .84rem; font-weight: 750; }
+ul.marketChoices a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; padding: .25rem .55rem; color: var(--jr-blue); font-size: .84rem; font-weight: 750; }
 .marketChoices a:hover { text-decoration: underline; }

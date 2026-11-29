@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function AccountingDirectory() {
   return <SiteShell><main>
     <section className="page-hero"><div className="wrap page-hero-inner">
-      <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/markets/uae">UAE</Link><span aria-current="page">Accounting</span></nav>
+      <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/uae">UAE</Link><span aria-current="page">Accounting</span></nav>
       <h1>{title}</h1>
       <p className="lead">{description}</p>
       <div className="hero-actions"><a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=UAE%20accounting%20support%20quote%20in%20AED">Request an AED quote</a></div>

@@ -3,6 +3,13 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [{
+      source: "/markets/:region(uae|india|saudi-arabia|uk-europe|usa|singapore)",
+      destination: "/:region",
+      permanent: true,
+    }]
+  },
   async headers() {
     return [
       {

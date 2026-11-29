@@ -1,38 +1,28 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { notFound } from "next/navigation"
 import { ArrowRight, ArrowUpRight } from "lucide-react"
 import { SiteShell } from "@/components/jobready/site-chrome"
 import { countryHubs } from "@/lib/jobready-country-hubs"
 import { siteUrl } from "@/lib/jobready-data"
 
-type Props = { params: Promise<{ locale: string }> }
+import { regionalAlternates, regionalPhone } from "@/lib/jobready-regions"
 
-export const dynamicParams = false
+type Hub = (typeof countryHubs)[number]
 
-export function generateStaticParams() {
-  return countryHubs.map(({ slug }) => ({ locale: slug }))
-}
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale } = await params
-  const hub = countryHubs.find(({ slug }) => slug === locale)
-  if (!hub) notFound()
-  const canonical = `${siteUrl}/markets/${hub.slug}`
+export function countryMetadata(hub: Hub): Metadata {
+  const canonical = `${siteUrl}/${hub.slug}`
   const title = `${hub.title} | JobReady`
   return {
     title: { absolute: title },
     description: hub.description,
-    alternates: { canonical },
+    alternates: { canonical, languages: regionalAlternates },
     openGraph: { type: "website", url: canonical, title, description: hub.description },
     twitter: { card: "summary", title, description: hub.description },
   }
 }
 
-export default async function CountryHub({ params }: Props) {
-  const { locale } = await params
-  const hub = countryHubs.find(({ slug }) => slug === locale)
-  if (!hub) notFound()
+export function CountryHub({ hub }: { hub: Hub }) {
+  const phone = regionalPhone(hub.slug)
   const subject = encodeURIComponent(`JobReady enquiry for ${hub.name} (${hub.currency})`)
   const quote = `mailto:Hello@jobreadybpo.com?subject=${subject}`
   const whatsapp = `https://wa.me/919172712982?text=${encodeURIComponent(`Hi JobReady, I'd like to discuss outsourcing for ${hub.name} and request a quote in ${hub.currency}.`)}`
@@ -42,13 +32,14 @@ export default async function CountryHub({ params }: Props) {
       <main>
         <section className="page-hero">
           <div className="wrap page-hero-inner">
-            <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/#global-coverage">Global Coverage</Link><span aria-current="page">{hub.name}</span></nav>
+            <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/global#global-coverage">Global Coverage</Link><span aria-current="page">{hub.name}</span></nav>
             <p className="eyebrow">{hub.name} · Quotes in {hub.currency}</p>
             <h1>{hub.headline}</h1>
             <p className="lead">{hub.description}</p>
             <div className="hero-actions">
               <a className="button-primary" href={whatsapp}>Discuss your workflow <ArrowUpRight size={16} aria-hidden="true" /></a>
-              <a className="button-secondary" href={quote}>Request a {hub.currency} quote</a>
+              <a className="button-secondary" id="regional-quote" style={{ scrollMarginTop: 140 }} href={quote}>Request a {hub.currency} quote</a>
+              {phone && <a className="button-secondary" href={`tel:${phone}`}>Call {phone}</a>}
             </div>
           </div>
         </section>
@@ -78,7 +69,7 @@ export default async function CountryHub({ params }: Props) {
               {hub.slug === "uae" && <Link className="button-secondary" href="/markets/uae/accounting">Explore UAE accounting services</Link>}
               <h2>Explore other markets</h2>
               <ul className="faq-list">
-                {countryHubs.filter(({ slug }) => slug !== hub.slug).map(({ slug, name, currency }) => <li key={slug}><Link href={`/markets/${slug}`}>{name} · {currency}</Link></li>)}
+                {countryHubs.filter(({ slug }) => slug !== hub.slug).map(({ slug, name, currency }) => <li key={slug}><Link href={`/${slug}`}>{name} · {currency}</Link></li>)}
               </ul>
             </aside>
           </div>
