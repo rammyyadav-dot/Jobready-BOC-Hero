@@ -17,7 +17,7 @@ export function SiteFooter() {
         <div className="footer-col"><span className="footer-label">Markets</span><Link href="/markets/en-in/global-payroll-services">India · EN-IN</Link><Link href="/markets/en-gb/global-payroll-services">United Kingdom · EN-GB</Link><Link href="/india-tourism-representation-office">India market entry</Link></div>
         <div className="footer-contact"><span className="footer-label">Start a conversation</span><a href="mailto:Hello@jobreadybpo.com">Hello@jobreadybpo.com <MoveUpRight size={14} aria-hidden="true" /></a><a href="tel:+919172712982">+91 91727 12982</a><a href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer">WhatsApp JobReady <MoveUpRight size={14} aria-hidden="true" /></a><span>Bangalore, Delhi, Patna, India</span></div>
       </div>
-      <div className="wrap footer-bottom"><span>© {new Date().getFullYear()} JobReady Business Outsourcing (OPC) Private Limited</span><span>Service scope, jurisdiction and delivery terms are confirmed for each engagement.</span></div>
+      <div className="wrap footer-bottom"><span>© {new Date().getFullYear()} JobReady Business Outsourcing (OPC) Private Limited<br />CIN: U52291BR2025OPC076523 · GSTIN: 10AAGCJ9169A1ZU</span><span>Service scope, jurisdiction and delivery terms are confirmed for each engagement.</span></div>
     </footer>
   )
 }
