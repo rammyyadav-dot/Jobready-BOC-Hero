@@ -4,7 +4,7 @@
   z-index: 30;
   background: var(--jr-white);
   border-bottom: 1px solid var(--jr-border);
-  font-family: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  font-family: var(--jr-font);
 }
 
 .bar {
@@ -101,7 +101,7 @@
 .coverageDetails { display: block; padding: .85rem 0; line-height: 1.6; }
 .coverageDetails p { margin-top: .55rem; }
 .badge { display: inline-block; margin: 0 .5rem .4rem 0; padding: .15rem .55rem; border-radius: 999px; background: #edf0ff; color: #1428c5; font-size: .78rem; font-weight: 750; }
-.marketSection { font-family: "Plus Jakarta Sans Variable", system-ui, sans-serif; background: var(--jr-paper); padding: clamp(1rem, 4vw, 3rem); border-radius: 1.5rem; }
+.marketSection { font-family: var(--jr-font); background: var(--jr-paper); padding: clamp(1rem, 4vw, 3rem); border-radius: 1.5rem; }
 .marketSection h2 { font-size: clamp(1.6rem, 3.5vw, 2.75rem); font-weight: 800; margin-bottom: .75rem; }
 .priceBlock { border-top: 1px solid var(--jr-border); padding-top: 1rem; scroll-margin-top: 140px; }
 .priceBlock h3 { font-size: 1.25rem; font-weight: 800; }

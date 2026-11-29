@@ -1,181 +1,94 @@
 import type { Metadata } from "next"
-import { regionalAlternates } from "@/lib/jobready-regions"
-import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
-import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
-import { ServiceDirectory } from "@/components/jobready/service-directory"
-import { GlobalMarketSection } from "@/components/jobready/site-header"
+import { ArrowRight, CheckCircle2, ClipboardList, ListChecks, Users } from "lucide-react"
+import { CuratedDirectory, Discovery, RoiCalculator, Verticals } from "@/components/jobready/home-interactions"
 import { SiteShell } from "@/components/jobready/site-chrome"
-import { industries } from "@/lib/jobready-industries"
+import { countryHubs } from "@/lib/jobready-country-hubs"
+import { featuredServices } from "@/lib/jobready-featured-services"
+import { getPillar, pages } from "@/lib/jobready-data"
+import { regionalAlternates } from "@/lib/jobready-regions"
+import { uaeAccountingBase, uaeAccountingPages } from "@/lib/jobready-uae-accounting"
 
-const peoplePlatform = [
-  { label: "Jobready Payroll", href: "/payroll-administration-outsourcing-india", icon: Landmark },
-  { label: "Jobready HR", href: "/staffing-back-office-outsourcing-india", icon: Users },
-  { label: "Jobready IT", href: "/jobready-tech-travel-platform-support", icon: MonitorCog },
-  { label: "Jobready Service", href: "/back-office-outsourcing-india", icon: Handshake },
-]
+const title = "Enterprise Accounting & Back-Office Teams | JobReady"
+const description = "Build an India-based team for accounting support, travel operations, recruitment and back-office workflows with clear handoffs and approval ownership."
 
-const servicePillars = [
-  { title: "Business process outsourcing", text: "Flexible front- and back-office support, built around your workflows, quality checks and customer promises.", href: "/back-office-outsourcing-india", icon: Workflow },
-  { title: "Travel & hospitality operations", text: "Reservations, GDS/CRS workflows, guest communications and travel finance support.", href: "/travel-bpo-services-india", icon: Plane },
-  { title: "Global payroll & workforce", text: "Explore payroll, onboarding and workforce operations by market and engagement scope.", href: "/payroll-administration-outsourcing-india", icon: Users },
-  { title: "Talent & contractual staffing", text: "Recruitment, workforce planning and hospitality talent programmes for growing teams.", href: "/hospitality-recruitment-agency-india", icon: BriefcaseBusiness },
-  { title: "Destination marketing & exhibitions", text: "India representation, travel-trade roadshows and destination growth programmes.", href: "/india-tourism-representation-office", icon: Building2 },
-  { title: "Technology & managed support", text: "Travel platform administration, support desk operations and system integration services.", href: "/jobready-tech-travel-platform-support", icon: MonitorCog },
-]
+export const metadata: Metadata = {
+  title: { absolute: title },
+  description,
+  alternates: { canonical: "/global", languages: regionalAlternates },
+  openGraph: { type: "website", title, description, url: "/global" },
+  twitter: { card: "summary", title, description },
+}
 
-const industryDetails = [
-  "Technology, startups & GCCs",
-  "Banking & financial services",
-  "Trade, retail & e-commerce",
-  "Healthcare & medical services",
-  "Tourism & hospitality",
-  "Transport, logistics & warehousing",
-  "Telecommunications & media",
-  "Education & professional services",
+const featuredSlugs = new Set(featuredServices.map(({ slug }) => slug))
+const directoryEntries = [
+  ...featuredServices.map(({ slug, title, description }) => ({ href: `/${slug}`, title, description, category: slug.startsWith("payroll") ? "Bookkeeping & Payroll" : "Industry Specific" })),
+  ...uaeAccountingPages.map(({ slug, title, workflow, group }) => ({
+    href: `${uaeAccountingBase}/${slug}`, title, description: workflow,
+    category: slug.includes("virtual-cfo") ? "Fractional CFO" : /tax|audit|vat/.test(slug) ? "UAE Tax & Audit" : /bookkeep|payroll/.test(slug) || group === "Finance operations" ? "Bookkeeping & Payroll" : "Industry Specific",
+  })),
+  ...pages.filter(({ slug }) => !featuredSlugs.has(slug)).map(({ slug, h1, tagline, number }) => ({
+    href: `/${slug}`, title: h1, description: tagline, category: getPillar(number) === "Global payroll & workforce" ? "Bookkeeping & Payroll" : "Industry Specific",
+  })),
 ]
-const industryIcons = [Cpu, Landmark, ShoppingBag, HeartPulse, Hotel, Truck, Radio, GraduationCap]
-const industrySummaries = [
-  "BPM, IT support, software operations and managed delivery.",
-  "Operational support designed around your controls and approvals.",
-  "Marketplace, order and customer experience operations.",
-  "Non-clinical patient, appointment and administrative support.",
-  "Travel-trained teams across reservations, guest care and trade.",
-  "Shipment, warehouse and supply chain support workflows.",
-  "Subscriber care, service desk and content operations.",
-  "Learner services and professional practice administration.",
-]
-
-export const metadata: Metadata = { alternates: { canonical: "/global", languages: regionalAlternates } }
 
 export default function HomePage() {
-  return (
-    <SiteShell>
-      <main>
-        <section className="hero global-hero">
-          <div className="wrap global-hero-grid">
-            <div className="global-hero-copy">
-              <span className="eyebrow">PEOPLE OPERATIONS WITHOUT BORDERS</span>
-              <h1>Build your back-office team<br /><span>without borders.</span></h1>
-              <p className="hero-copy">Scale global operations with dedicated, compliance-ready teams across travel, payroll, and enterprise BPO - eliminating office setup costs, fixed overhead, and multi-country hiring friction.</p>
-              <div className="hero-actions">
-                <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Book%20a%20JobReady%20demo">Get a demo <ArrowRight size={16} aria-hidden="true" /></a>
-                <a className="button-secondary" href="tel:+919172712982">Speak to sales <ArrowUpRight size={15} aria-hidden="true" /></a>
-              </div>
-            </div>
-            <div className="global-hero-visual">
-              <img src="/images/global-team-hero.webp" width={1264} height={848} fetchPriority="high" alt="A diverse global team working together with workforce and payroll dashboards" />
-              <div className="visual-badge"><span className="badge-dot" /> People, process, progress</div>
-            </div>
-          </div>
-        </section>
+  return <SiteShell><main className="jr-home">
+    <section className="jr-band">
+      <div className="wrap jr-split">
+        <div>
+          <h1>Enterprise accounting, tax support &amp; back-office teams</h1>
+          <p className="jr-lead">Build a dedicated India-based team for your UAE, UK or US operations. Agree the work, approval owners and reporting before you launch.</p>
+          <div className="hero-actions"><Discovery /><Link className="button-secondary" href="#pricing">Calculate Your Savings</Link></div>
+          <ul className="jr-proof"><li>Dedicated teams</li><li>Documented handoffs</li><li>Clear approvals</li></ul>
+        </div>
+        <div className="jr-dashboard" aria-label="Example finance operations dashboard">
+          <div className="jr-dashboard-head"><strong>Finance operations</strong><span>Example dashboard</span></div>
+          <dl>{[
+            { title: "Monthly P&L", detail: "Close pack", status: "Ready for review", Icon: ClipboardList },
+            { title: "UAE VAT & corporate tax", detail: "Supporting records", status: "Adviser review", Icon: ListChecks },
+            { title: "Dedicated operations team", detail: "Queue ownership", status: "Owners assigned", Icon: Users },
+          ].map(({ title: label, detail, status, Icon }) => <div key={label}><dt><Icon size={20} aria-hidden="true" /><span><strong>{label}</strong><small>{detail}</small></span></dt><dd>{status}</dd></div>)}</dl>
+          <Link className="text-link" href="/uae">Explore UAE operations <ArrowRight size={16} aria-hidden="true" /></Link>
+        </div>
+      </div>
+    </section>
 
-        <section className="proof-strip global-proof" aria-label="People operations support">
-          <div className="wrap global-proof-grid">
-            <div><strong>Hire</strong><span>Talent and recruitment support</span></div>
-            <div><strong>Manage</strong><span>Onboarding and workforce operations</span></div>
-            <div><strong>Pay</strong><span>Payroll coordination by scope</span></div>
-            <div><strong>Scale</strong><span>Processes built around your team</span></div>
-          </div>
-        </section>
+    <section className="jr-trust" aria-label="Accounting tools and operating scope">
+      <div className="wrap jr-trust-row">
+        <strong>Tools and workflows we can scope</strong>
+        <ul><li>Zoho Books</li><li>Xero</li><li>QuickBooks</li><li>UAE tax record preparation</li><li>Access and approval controls</li></ul>
+      </div>
+    </section>
 
-        <section className="section" id="people-platform" aria-labelledby="people-platform-title">
-          <div className="wrap" style={{ fontFamily: '"Plus Jakarta Sans Variable", system-ui, sans-serif' }}>
-            <h2 id="people-platform-title" className="mx-auto max-w-[28ch] text-center text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-              Jobready is your all-in-one Global People Platform
-            </h2>
-            <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-              {peoplePlatform.map(({ label, href, icon: Icon }, index) => (
-                <li key={href}>
-                  <Link href={href} className="group flex h-full min-h-36 flex-col items-center justify-center gap-4 rounded-3xl bg-[#FFF5D1] px-3 py-6 text-center text-sm font-bold text-[#0F0F0F] hover:bg-[#FFD746] sm:text-lg">
-                    <span className={index === 0 ? "grid size-14 place-items-center rounded-2xl bg-[#1D36F4] text-white" : "grid size-14 place-items-center rounded-2xl bg-white/80 text-[#1D36F4]"}>
-                      <Icon size={28} strokeWidth={1.9} aria-hidden="true" />
-                    </span>
-                    <span className="inline-flex items-center justify-center gap-2">{label}<ArrowUpRight size={15} className="hidden shrink-0 sm:block" aria-hidden="true" /></span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+    <section className="jr-band" id="services">
+      <div className="wrap" id="people-platform">
+        <h2>JobReady is your all-in-one Global People Platform</h2>
+        <Verticals />
+        <nav className="jr-regional-links" id="global-coverage" aria-label="Regional services">
+          {countryHubs.map(({ slug, name }) => <Link key={slug} href={`/${slug}`}>{name}<ArrowRight size={14} aria-hidden="true" /></Link>)}
+        </nav>
+        <div className="jr-quick-links" id="industries"><Link className="text-link" href="/services">Browse industry services <ArrowRight size={14} aria-hidden="true" /></Link><Link className="text-link" id="india-workforce" href="/india">Build your India team <ArrowRight size={14} aria-hidden="true" /></Link></div>
+      </div>
+    </section>
 
-        <section className="section" id="services">
-          <div className="wrap">
-            <div className="section-heading">
-              <div><p className="section-kicker">WHAT WE DO</p><h2>One partner. The right support for your next stage.</h2></div>
-              <p>From an individual workflow to a dedicated operating team, start with the outcome you need and shape the delivery model around it.</p>
-            </div>
-            <div className="pillar-grid">
-              {servicePillars.map(({ title, text, href, icon: Icon }, index) => <article className="pillar-card" key={title}>
-                <span className="pillar-icon"><Icon size={21} strokeWidth={1.8} aria-hidden="true" /></span>
-                <h3>{title}</h3><p>{text}</p>
-                <Link className="text-link" href={href}>Explore this capability <ArrowRight size={14} aria-hidden="true" /></Link>
-              </article>)}
-            </div>
-          </div>
-        </section>
+    <section className="jr-band jr-tinted" id="pricing"><div className="wrap">
+      <h2>Compare your annual operating costs</h2>
+      <p className="jr-lead">Model the same team size in-house and with JobReady.</p>
+      <RoiCalculator />
+    </div></section>
 
-        <GlobalMarketSection />
+    <section className="jr-band" id="service-directory"><div className="wrap">
+      <h2>Find the right service</h2>
+      <CuratedDirectory entries={directoryEntries} />
+    </div></section>
 
-        <section className="section section-paper" id="industries">
-          <div className="wrap">
-            <div className="section-heading">
-              <div><p className="section-kicker">INDUSTRIES WE SUPPORT</p><h2>Built for the service industries that keep business moving.</h2></div>
-              <p>JobReady scopes operational and administrative services to each client&apos;s sector, systems and responsibilities. Explore where a delivery partnership could fit.</p>
-            </div>
-            <div className="industry-grid">
-              {industries.map((industry, index) => {
-                const Icon = industryIcons[index]
-                return <Link href={`/industries/${industry.slug}`} className="industry-card" key={industry.slug}>
-                  <span className="industry-number">{industry.number} / INDUSTRY</span>
-                  <h3>{industry.name}</h3><p>{industrySummaries[index]}</p>
-                  <span className="industry-arrow">View industry approach <ArrowRight size={14} aria-hidden="true" /></span>
-                  <Icon className="sr-only" aria-hidden="true" />
-                </Link>
-              })}
-            </div>
-          </div>
-        </section>
-
-        <section className="section section-dark">
-          <div className="wrap">
-            <div className="section-heading">
-              <div><p className="section-kicker">A BETTER WAY TO OUTSOURCE</p><h2>More considered than a hand-off. More human than a platform.</h2></div>
-              <p>We begin with context and a clear service agreement—then build a team and operating rhythm your people can work with.</p>
-            </div>
-            <div className="value-grid">
-              <article className="value-item"><span className="value-num">01 / UNDERSTAND</span><h3>Listen before we design.</h3><p>We learn the work, your tools, customer expectations and the exceptions your team handles every day.</p></article>
-              <article className="value-item"><span className="value-num">02 / CONFIGURE</span><h3>Make the process work.</h3><p>Agree roles, access, measures, escalation paths and knowledge transfer before operational handover.</p></article>
-              <article className="value-item"><span className="value-num">03 / IMPROVE</span><h3>Keep quality in view.</h3><p>Use agreed reporting and regular reviews to identify issues, refine workflows and support your goals.</p></article>
-            </div>
-          </div>
-        </section>
-
-        <section className="section" id="service-directory">
-          <div className="wrap">
-            <div className="section-heading">
-              <div><p className="section-kicker">100 SERVICE LANDING PAGES</p><h2>Find the capability that fits.</h2></div>
-              <p>Browse the complete JobReady service catalogue by topic. Each page explains an area of support and links to related capabilities.</p>
-            </div>
-            <div className="related-grid">
-              {featuredServices.map(({ slug, title, outcome }) => (
-                <Link className="related-card" key={slug} href={`/${slug}`}>
-                  <h3>{title}</h3>
-                  <p>{outcome}</p>
-                </Link>
-              ))}
-            </div>
-            <ServiceDirectory />
-          </div>
-        </section>
-
-        <section className="section section-paper">
-          <div className="wrap cta-band">
-            <div><h2>Let&apos;s map the work that will move you forward.</h2><p>Tell us about your team, customer journey or operating challenge. We&apos;ll start with a practical conversation about scope, fit and next steps.</p></div>
-            <div className="cta-actions"><a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=JobReady%20business%20enquiry">Hello@jobreadybpo.com <ArrowUpRight size={15} aria-hidden="true" /></a><a className="button-secondary" href="tel:+919172712982">+91 91727 12982</a><a className="button-secondary" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
-          </div>
-        </section>
-      </main>
-    </SiteShell>
-  )
+    <section className="jr-band jr-executive" aria-labelledby="executive-title"><div className="wrap">
+      <h2 id="executive-title">Agree the scope before your team starts</h2>
+      <div className="jr-commitments">
+        {[["Launch plan", "Confirm staffing, access and start dates."], ["Backlog handover", "Agree the queue, review checkpoints and acceptance criteria."], ["Named point of contact", "Agree who reports progress and handles escalations."]].map(([label, detail]) => <div key={label}><CheckCircle2 size={20} aria-hidden="true" /><h3>{label}</h3><p>{detail}</p></div>)}
+      </div>
+      <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=JobReady%20custom%20pricing">Get Custom Pricing <ArrowRight size={17} aria-hidden="true" /></a>
+    </div></section>
+  </main></SiteShell>
 }
