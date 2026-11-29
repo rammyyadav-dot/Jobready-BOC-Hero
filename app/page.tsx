@@ -2,7 +2,6 @@ import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
 import { ServiceDirectory } from "@/components/jobready/service-directory"
-import { GlobalMarketSection } from "@/components/jobready/site-header"
 import { SiteShell } from "@/components/jobready/site-chrome"
 import { industries } from "@/lib/jobready-industries"
 
@@ -110,8 +109,6 @@ export default function HomePage() {
             </div>
           </div>
         </section>
-
-        <GlobalMarketSection />
 
         <section className="section section-paper" id="industries">
           <div className="wrap">

@@ -10,15 +10,15 @@
 .bar {
   display: flex;
   align-items: center;
-  gap: clamp(.6rem, 1.5vw, 1.6rem);
+  gap: clamp(1rem, 3vw, 3.5rem);
   max-width: 1440px;
   min-height: 76px;
-  padding: 0 clamp(1rem, 2.5vw, 3rem);
+  padding: 0 clamp(1rem, 4vw, 4rem);
   margin: auto;
 }
 
 .brand {
-  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
   font-weight: 800;
   letter-spacing: -.075em;
   line-height: 1;
@@ -27,6 +27,7 @@
 .drawer { flex: 1; }
 .mobileToggle { display: none; }
 .nav { display: flex; align-items: center; gap: .3rem; }
+.disclosure:last-child { margin-inline-start: auto; }
 .trigger, .demo, .mobileToggle {
   align-items: center;
   gap: .5rem;
@@ -35,7 +36,7 @@
   font-weight: 750;
   white-space: nowrap;
 }
-.trigger { display: flex; list-style: none; padding: .6rem .55rem; cursor: pointer; font-size: .9rem; }
+.trigger { display: flex; list-style: none; padding: .6rem clamp(.5rem, 1vw, .9rem); cursor: pointer; font-size: .9rem; }
 .trigger::-webkit-details-marker, .mobileToggle::-webkit-details-marker { display: none; }
 .trigger:hover, .disclosure[open] > .trigger { background: #edf0ff; color: var(--jr-blue); }
 .disclosure[open] > .trigger .chevron { transform: rotate(180deg); }
@@ -71,7 +72,7 @@
 .header :focus-visible { outline: 2px solid var(--jr-blue); outline-offset: 2px; }
 .panelIntro a:focus-visible { outline-color: white; }
 
-@media (max-width: 1180px) {
+@media (max-width: 960px) {
   .bar { gap: .55rem; min-height: 66px; }
   .drawer { margin-inline-start: auto; flex: none; }
   .mobileToggle { display: flex; list-style: none; padding: 0 .45rem; cursor: pointer; font-size: .82rem; }
@@ -85,31 +86,4 @@
 @media (max-width: 390px) {
   .demo { padding-inline: .55rem; }
   .demo svg { display: none; }
-}
-
-.actions { display: flex; align-items: center; gap: .5rem; }
-.marketSelect { display: flex; align-items: center; gap: .4rem; min-height: 44px; border: 1px solid var(--jr-border); border-radius: .65rem; padding: 0 .5rem; color: var(--jr-blue); }
-.marketSelect select { width: 9rem; min-height: 42px; font: inherit; font-size: .75rem; font-weight: 750; color: var(--jr-black); }
-.account { position: relative; }
-.login { display: grid; place-items: center; min-height: 44px; padding: 0 .7rem; border: 1px solid var(--jr-border); border-radius: 999px; list-style: none; white-space: nowrap; cursor: pointer; font-weight: 750; font-size: .82rem; }
-.login::-webkit-details-marker { display: none; }
-.accountPanel { position: absolute; right: 0; top: calc(100% + .5rem); z-index: 2; width: min(230px, 80vw); padding: 1rem; border-radius: .75rem; border: 1px solid var(--jr-border); background: white; box-shadow: 0 12px 32px #10204a29; font-size: .85rem; }
-.accountPanel a { display: inline-flex; align-items: center; gap: .3rem; margin-top: .5rem; color: var(--jr-blue); font-weight: 750; }
-.marketChoices { display: flex; flex-wrap: wrap; gap: .5rem; padding-block: .5rem; }
-.marketChoices button { min-height: 44px; border: 1px solid var(--jr-border); border-radius: .65rem; padding: .4rem .75rem; cursor: pointer; font-weight: 750; background: white; }
-.marketChoices button[aria-pressed="true"] { background: var(--jr-blue); color: white; border-color: var(--jr-blue); }
-.coverageDetails { display: block; padding: .85rem 0; line-height: 1.6; }
-.coverageDetails p { margin-top: .55rem; }
-.badge { display: inline-block; margin: 0 .5rem .4rem 0; padding: .15rem .55rem; border-radius: 999px; background: #edf0ff; color: #1428c5; font-size: .78rem; font-weight: 750; }
-.marketSection { font-family: "Plus Jakarta Sans Variable", system-ui, sans-serif; background: var(--jr-paper); padding: clamp(1rem, 4vw, 3rem); border-radius: 1.5rem; }
-.marketSection h2 { font-size: clamp(1.6rem, 3.5vw, 2.75rem); font-weight: 800; margin-bottom: .75rem; }
-.priceBlock { border-top: 1px solid var(--jr-border); padding-top: 1rem; scroll-margin-top: 140px; }
-.priceBlock h3 { font-size: 1.25rem; font-weight: 800; }
-.priceBlock p { margin: .3rem 0 .8rem; }
-@media (max-width: 650px) {
-  .bar { flex-wrap: wrap; padding-block: .4rem; }
-  .actions { width: 100%; justify-content: space-between; gap: .25rem; }
-  .marketSelect { flex: 1; min-width: 0; }
-  .marketSelect select { width: 100%; min-width: 0; }
-  .nav { max-height: calc(100dvh - 110px); }
 }
