@@ -82,15 +82,16 @@ function marketLabel(market: Market) {
   return market.region ? `${market.name} (${market.region} / ${market.currency})` : `${market.name} (${market.currency})`
 }
 
-function MarketSelect({ market, onNavigate }: { market: Market; onNavigate: () => void }) {
+export function MarketSelect({ onNavigate, label = "Country and pricing currency" }: { onNavigate?: () => void; label?: string }) {
+  const market = useMarket()
   const router = useRouter()
   return <label className={styles.marketSelect}>
     <Globe2 size={17} aria-hidden="true" />
-    <span className="sr-only">Country and pricing currency</span>
+    <span className="sr-only">{label}</span>
     <select value={market.name} onChange={(event) => {
       const selected = markets.find(({ name }) => name === event.target.value)
       if (selected) {
-        onNavigate()
+        onNavigate?.()
         router.push(`/${selected.slug}`)
       }
     }}>
@@ -210,7 +211,7 @@ export function SiteHeader() {
           </nav>
         </details>
         <div className={styles.actions}>
-          <MarketSelect market={market} onNavigate={closeMenus} />
+          <MarketSelect onNavigate={closeMenus} />
           <details className={styles.account}>
             <summary className={styles.login}>Log in</summary>
             <div className={styles.accountPanel}><p>Need access to your JobReady account?</p><a href={enquiry("JobReady client portal access")}>Request access <ArrowUpRight size={14} aria-hidden="true" /></a></div>
