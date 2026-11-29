@@ -56,8 +56,11 @@ export default function HomePage() {
           <div className="wrap global-hero-grid">
             <div className="global-hero-copy">
               <span className="eyebrow">PEOPLE OPERATIONS WITHOUT BORDERS</span>
-              <h1>Build your back-office team<br /><span>without borders.</span></h1>
-              <p className="hero-copy">Scale global operations with dedicated teams for customer operations, payroll administration and business process outsourcing. Define the work, approvals and reporting before you launch.</p>
+              <h1 className="[font-family:'Plus_Jakarta_Sans_Variable',system-ui,sans-serif] [font-weight:800]">
+                Build your back-office team{" "}
+                <span className="inline-block rounded-lg bg-[var(--jr-yellow)] px-[0.18em] text-[var(--jr-black)]">Borderless</span>
+              </h1>
+              <p className="hero-copy">Run customer operations, payroll administration and back-office workflows with a dedicated team in India.</p>
               <div className="hero-actions">
                 <a className="button-primary" href="mailto:Hello@jobreadybpo.com?subject=Book%20a%20JobReady%20demo">Get a demo <ArrowRight size={16} aria-hidden="true" /></a>
                 <a className="button-secondary" href="tel:+919172712982">Speak to sales <ArrowUpRight size={15} aria-hidden="true" /></a>
