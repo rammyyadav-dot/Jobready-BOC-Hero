@@ -97,7 +97,7 @@ export function SiteHeader() {
       }
     }}>
       <div className={styles.bar}>
-        <Link className={styles.brand} href="/" aria-label="JobReady home" onClick={closeMenus}>jobready<span>.</span></Link>
+        <Link className={styles.brand} href="/" aria-label="JobReady home" onClick={closeMenus}>JOB<span>READY</span></Link>
         <details className={styles.drawer} open>
           <summary className={styles.mobileToggle}><Menu size={21} aria-hidden="true" /> Menu</summary>
           <nav className={styles.nav} aria-label="Main navigation">
