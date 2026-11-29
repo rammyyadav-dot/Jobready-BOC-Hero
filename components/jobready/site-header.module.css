@@ -23,7 +23,7 @@
   letter-spacing: -.075em;
   line-height: 1;
 }
-.brand span { color: var(--jr-blue); }
+.brand span { color: var(--jr-yellow, #FFD746); }
 .drawer { flex: 1; }
 .mobileToggle { display: none; }
 .nav { display: flex; align-items: center; gap: .3rem; }
