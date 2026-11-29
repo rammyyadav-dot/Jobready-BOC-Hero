@@ -1,9 +1,16 @@
 import { featuredServices } from "@/lib/jobready-featured-services"
 import Link from "next/link"
-import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
+import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Cpu, GraduationCap, Handshake, HeartPulse, Hotel, Landmark, MonitorCog, Plane, Radio, ShoppingBag, Truck, Users, Workflow } from "lucide-react"
 import { ServiceDirectory } from "@/components/jobready/service-directory"
 import { SiteShell } from "@/components/jobready/site-chrome"
 import { industries } from "@/lib/jobready-industries"
+
+const peoplePlatform = [
+  { label: "Jobready Payroll", href: "/payroll-administration-outsourcing-india", icon: Landmark },
+  { label: "Jobready HR", href: "/staffing-back-office-outsourcing-india", icon: Users },
+  { label: "Jobready IT", href: "/jobready-tech-travel-platform-support", icon: MonitorCog },
+  { label: "Jobready Service", href: "/back-office-outsourcing-india", icon: Handshake },
+]
 
 const servicePillars = [
   { title: "Business process outsourcing", text: "Flexible front- and back-office support, built around your workflows, quality checks and customer promises.", href: "/back-office-outsourcing-india", icon: Workflow },
@@ -64,6 +71,26 @@ export default function HomePage() {
             <div><strong>Manage</strong><span>Onboarding and workforce operations</span></div>
             <div><strong>Pay</strong><span>Payroll coordination by scope</span></div>
             <div><strong>Scale</strong><span>Processes built around your team</span></div>
+          </div>
+        </section>
+
+        <section className="section" id="people-platform" aria-labelledby="people-platform-title">
+          <div className="wrap" style={{ fontFamily: '"Plus Jakarta Sans Variable", system-ui, sans-serif' }}>
+            <h2 id="people-platform-title" className="mx-auto max-w-[28ch] text-center text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+              Jobready is your all-in-one Global People Platform
+            </h2>
+            <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+              {peoplePlatform.map(({ label, href, icon: Icon }, index) => (
+                <li key={href}>
+                  <Link href={href} className="group flex h-full min-h-36 flex-col items-center justify-center gap-4 rounded-3xl bg-[#FFF5D1] px-3 py-6 text-center text-sm font-bold text-[#0F0F0F] hover:bg-[#FFD746] sm:text-lg">
+                    <span className={index === 0 ? "grid size-14 place-items-center rounded-2xl bg-[#1D36F4] text-white" : "grid size-14 place-items-center rounded-2xl bg-white/80 text-[#1D36F4]"}>
+                      <Icon size={28} strokeWidth={1.9} aria-hidden="true" />
+                    </span>
+                    <span className="inline-flex items-center justify-center gap-2">{label}<ArrowUpRight size={15} className="hidden shrink-0 sm:block" aria-hidden="true" /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
