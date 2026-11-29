@@ -9,10 +9,10 @@ import { SiteShell } from "@/components/jobready/site-chrome"
 import { industries } from "@/lib/jobready-industries"
 
 const peoplePlatform = [
-  { label: "Jobready Payroll", href: "/payroll-administration-outsourcing-india", icon: Landmark },
-  { label: "Jobready HR", href: "/staffing-back-office-outsourcing-india", icon: Users },
-  { label: "Jobready IT", href: "/business-platform-support", icon: MonitorCog },
-  { label: "Jobready Service", href: "/back-office-outsourcing-india", icon: Handshake },
+  { label: "Payroll", href: "/payroll-administration-outsourcing-india", icon: Landmark },
+  { label: "HR", href: "/staffing-back-office-outsourcing-india", icon: Users },
+  { label: "IT Support", href: "/business-platform-support", icon: MonitorCog },
+  { label: "BPO Services", href: "/back-office-outsourcing-india", icon: Handshake },
 ]
 
 const servicePillars = [
@@ -73,18 +73,17 @@ export default function HomePage() {
         </section>
 
         <section className="section" id="people-platform" aria-labelledby="people-platform-title">
-          <div className="wrap" style={{ fontFamily: '"Plus Jakarta Sans Variable", system-ui, sans-serif' }}>
-            <h2 id="people-platform-title" className="mx-auto max-w-[28ch] text-center text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-              Jobready is your all-in-one Global People Platform
+          <div className="wrap [font-family:'Plus_Jakarta_Sans_Variable',system-ui,sans-serif]">
+            <h2 id="people-platform-title" className="mx-auto max-w-[24ch] text-center text-3xl leading-tight font-extrabold tracking-tight text-[var(--jr-black)] sm:text-5xl">
+              Your all-in-one Global People Platform
             </h2>
-            <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-              {peoplePlatform.map(({ label, href, icon: Icon }, index) => (
-                <li key={href}>
-                  <Link href={href} className="group flex h-full min-h-36 flex-col items-center justify-center gap-4 rounded-3xl bg-[#FFF5D1] px-3 py-6 text-center text-sm font-bold text-[#0F0F0F] hover:bg-[#FFD746] sm:text-lg">
-                    <span className={index === 0 ? "grid size-14 place-items-center rounded-2xl bg-[#1D36F4] text-white" : "grid size-14 place-items-center rounded-2xl bg-white/80 text-[#1D36F4]"}>
-                      <Icon size={28} strokeWidth={1.9} aria-hidden="true" />
-                    </span>
-                    <span className="inline-flex items-center justify-center gap-2">{label}<ArrowUpRight size={15} className="hidden shrink-0 sm:block" aria-hidden="true" /></span>
+            <ul className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-4 lg:grid-cols-4">
+              {peoplePlatform.map(({ label, href, icon: Icon }) => (
+                <li className="min-w-0" key={href}>
+                  <Link href={href} className="group relative flex h-full min-h-28 flex-col items-start justify-between gap-3 rounded-xl border border-[var(--jr-border)] bg-[var(--jr-white)] p-4 text-[var(--jr-black)] motion-safe:transition-colors hover:border-[var(--jr-blue)] hover:bg-[var(--jr-paper)] focus-visible:border-[var(--jr-blue)] sm:min-h-32 sm:p-5">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-[var(--jr-paper)] text-[var(--jr-blue)] group-hover:bg-[var(--jr-yellow)] group-hover:text-[var(--jr-black)]" aria-hidden="true"><Icon size={20} strokeWidth={1.9} /></span>
+                    <span className="text-sm leading-snug font-extrabold sm:text-lg">{label}</span>
+                    <ArrowUpRight size={16} className="absolute top-4 right-4 text-[var(--jr-blue)] sm:top-5 sm:right-5" aria-hidden="true" />
                   </Link>
                 </li>
               ))}
