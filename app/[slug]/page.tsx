@@ -1,3 +1,5 @@
+import { FeaturedService, featuredMetadata } from "@/components/jobready/featured-service"
+import { featuredServices, getFeaturedService } from "@/lib/jobready-featured-services"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ServiceLanding } from "@/components/jobready/service-landing"
@@ -8,11 +10,14 @@ type Props = { params: Promise<{ slug: string }> }
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  return pages.map((page) => ({ slug: page.slug }))
+  const slugs = new Set([...pages.map(({ slug }) => slug), ...featuredServices.map(({ slug }) => slug)])
+  return Array.from(slugs, (slug) => ({ slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
+  const featured = getFeaturedService(slug)
+  if (featured) return featuredMetadata(featured)
   const page = getPage(slug)
   if (!page) return {}
   const pageTitle = page.title.replace(/\s*(?:\||–|-)\s*JobReady(?:\s+[A-Za-z]+)?\s*$/i, "").trim()
@@ -29,6 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ServicePage({ params }: Props) {
   const { slug } = await params
+  const featured = getFeaturedService(slug)
+  if (featured) return <FeaturedService service={featured} />
   const page = getPage(slug)
   if (!page) notFound()
   return <ServiceLanding page={page} />

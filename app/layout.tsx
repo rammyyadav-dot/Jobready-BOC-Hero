@@ -1,3 +1,4 @@
+import "@fontsource-variable/plus-jakarta-sans"
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { siteUrl } from '@/lib/jobready-data'
