@@ -378,3 +378,27 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   .footer-overview { grid-template-columns: 1fr; gap: 20px; }
   .footer-main { gap: 20px 12px; }
 }
+
+/* UAE accounting enterprise SEO template */
+.hero-meta { display: flex; flex-wrap: wrap; gap: 10px 14px; margin: 18px 0 10px; padding: 0; list-style: none; color: #DCE2FF; font-size: 12px; }
+.hero-meta li { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); }
+.tag-cloud { display: flex !important; flex-wrap: wrap; gap: 8px; padding: 0 !important; margin: 0 0 14px !important; list-style: none; grid-template-columns: none !important; }
+.tag-cloud li { padding: 0 !important; border: 0 !important; background: transparent !important; }
+.tag-cloud li::before { content: "" !important; }
+.tag { display: inline-block; padding: 6px 12px; border-radius: 999px; background: #EEF1FF; color: var(--jr-blue); border: 1px solid var(--jr-border); font-size: 11px; font-weight: 650; letter-spacing: .2px; }
+.pillar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 24px 0; }
+.pillar-card { padding: 20px; border: 1px solid var(--jr-border); border-radius: 15px; background: white; }
+.pillar-card h3 { margin: 0 0 8px; font-size: 16px; }
+.pillar-card p { margin: 0; color: var(--jr-muted); font-size: 12px; line-height: 1.6; }
+.pillar-card ul { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.pillar-card li { font-size: 12px; }
+.market-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 18px 0 32px; }
+.market-chip { padding: 16px 18px; border: 1px solid var(--jr-border); border-radius: 13px; background: #F8F9FC; }
+.market-chip strong { display: block; font-size: 13px; margin-bottom: 4px; }
+.market-chip span { color: var(--jr-muted); font-size: 11px; line-height: 1.6; }
+.emirate-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 18px 0 28px; }
+.emirate-card { padding: 18px; border: 1px solid var(--jr-border); border-radius: 13px; background: white; }
+.emirate-card strong { display: block; font-size: 14px; margin-bottom: 6px; color: var(--jr-blue); }
+.emirate-card p { margin: 0; color: var(--jr-muted); font-size: 11px; line-height: 1.6; }
+.zone-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 24px; padding: 0; list-style: none; }
+.zone-chips li { padding: 5px 10px; border-radius: 999px; background: #0C1A4B; color: white; font-size: 10px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
